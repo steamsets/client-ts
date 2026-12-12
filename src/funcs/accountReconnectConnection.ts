@@ -30,6 +30,8 @@ import { Result } from "../types/fp.js";
 
 /**
  * Reconnect OAuth connection
+ *
+ * If set, this operation will use {@link Security.token} from the global security.
  */
 export function accountReconnectConnection(
   client: SteamSetsCore,
@@ -98,7 +100,7 @@ async function $do(
 
   const secConfig = await extractSecurity(client._options.token);
   const securityInput = secConfig == null ? {} : { token: secConfig };
-  const requestSecurity = resolveGlobalSecurity(securityInput);
+  const requestSecurity = resolveGlobalSecurity(securityInput, [0]);
 
   const context = {
     options: client._options,
@@ -172,7 +174,7 @@ async function $do(
     M.json(200, operations.AccountReconnectConnectionResponse$inboundSchema, {
       key: "V1AccountReconnectResponseBody",
     }),
-    M.jsonErr([400, 401, 404, 422], errors.ErrorModel$inboundSchema, {
+    M.jsonErr([400, 401, 403, 404, 422], errors.ErrorModel$inboundSchema, {
       ctype: "application/problem+json",
     }),
     M.jsonErr(500, errors.ErrorModel$inboundSchema, {
