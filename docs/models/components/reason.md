@@ -1,13 +1,11 @@
 # Reason
 
-Deprecated. A preset reason, kept for older clients. Defaults to other
-
 ## Example Usage
 
 ```typescript
 import { Reason } from "@steamsets/client-ts/models/components";
 
-let value: Reason = "other";
+let value: Reason = "no_js";
 
 // Open enum: unrecognized values are captured as Unrecognized<string>
 ```
@@ -15,5 +13,5 @@ let value: Reason = "other";
 ## Values
 
 ```typescript
-"privacy" | "not_useful" | "inaccurate_data" | "unwanted_attention" | "other" | Unrecognized<string>
+"edge" | "no_js" | Unrecognized<string>
 ```

@@ -6,6 +6,7 @@ import { leaderboardGetAccount } from "../funcs/leaderboardGetAccount.js";
 import { leaderboardGetBucketLeaders } from "../funcs/leaderboardGetBucketLeaders.js";
 import { leaderboardGetChanges } from "../funcs/leaderboardGetChanges.js";
 import { leaderboardGetGroup } from "../funcs/leaderboardGetGroup.js";
+import { leaderboardGetLevelWindows } from "../funcs/leaderboardGetLevelWindows.js";
 import { leaderboardGetLowestRanks } from "../funcs/leaderboardGetLowestRanks.js";
 import { leaderboardPreviewAccountRank } from "../funcs/leaderboardPreviewAccountRank.js";
 import { ClientSDK, RequestOptions } from "../lib/sdks.js";
@@ -64,6 +65,20 @@ export class Leaderboard extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.LeaderboardGetGroupLeaderboardResponse> {
     return unwrapAsync(leaderboardGetGroup(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * Get the XP rank and the accounts around it for every level in a range
+   */
+  async getLevelWindows(
+    request: components.LeaderboardGetLevelWindowsRequestBody,
+    options?: RequestOptions,
+  ): Promise<operations.LeaderboardGetLevelWindowsResponse> {
+    return unwrapAsync(leaderboardGetLevelWindows(
       this,
       request,
       options,
