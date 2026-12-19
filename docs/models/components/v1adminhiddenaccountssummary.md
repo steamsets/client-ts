@@ -7,12 +7,6 @@ import { V1AdminHiddenAccountsSummary } from "@steamsets/client-ts/models/compon
 
 let value: V1AdminHiddenAccountsSummary = {
   owner: 1200,
-  reasons: [
-    {
-      count: 12,
-      reason: "privacy",
-    },
-  ],
   self: 30,
   staff: 4,
 };
@@ -20,9 +14,8 @@ let value: V1AdminHiddenAccountsSummary = {
 
 ## Fields
 
-| Field                                                                                        | Type                                                                                         | Required                                                                                     | Description                                                                                  | Example                                                                                      |
-| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| `owner`                                                                                      | *number*                                                                                     | :heavy_check_mark:                                                                           | Accounts the owner hid                                                                       | 1200                                                                                         |
-| `reasons`                                                                                    | [components.V1AdminOptOutReasonCount](../../models/components/v1adminoptoutreasoncount.md)[] | :heavy_check_mark:                                                                           | How often each opt-out reason was given, most common first                                   |                                                                                              |
-| `self`                                                                                       | *number*                                                                                     | :heavy_check_mark:                                                                           | Opt-outs in force                                                                            | 30                                                                                           |
-| `staff`                                                                                      | *number*                                                                                     | :heavy_check_mark:                                                                           | Staff restrictions in force                                                                  | 4                                                                                            |
+| Field                       | Type                        | Required                    | Description                 | Example                     |
+| --------------------------- | --------------------------- | --------------------------- | --------------------------- | --------------------------- |
+| `owner`                     | *number*                    | :heavy_check_mark:          | Accounts the owner hid      | 1200                        |
+| `self`                      | *number*                    | :heavy_check_mark:          | Opt-outs in force           | 30                          |
+| `staff`                     | *number*                    | :heavy_check_mark:          | Staff restrictions in force | 4                           |
