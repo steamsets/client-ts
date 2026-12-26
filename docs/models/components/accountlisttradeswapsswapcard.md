@@ -1,0 +1,23 @@
+# AccountListTradeSwapsSwapCard
+
+## Example Usage
+
+```typescript
+import { AccountListTradeSwapsSwapCard } from "@steamsets/client-ts/models/components";
+
+let value: AccountListTradeSwapsSwapCard = {
+  badgeLevel: 842347,
+  classId: 780966,
+  missingInSet: 552245,
+  spare: 904903,
+};
+```
+
+## Fields
+
+| Field                                                                                                                                                                              | Type                                                                                                                                                                               | Required                                                                                                                                                                           | Description                                                                                                                                                                        |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `badgeLevel`                                                                                                                                                                       | *number*                                                                                                                                                                           | :heavy_check_mark:                                                                                                                                                                 | The level of the card's badge that the set crafts for the receiver: its crafted level plus one, at most 5, or 1 for a foil badge. In badges, with the app and the type of the card |
+| `classId`                                                                                                                                                                          | *number*                                                                                                                                                                           | :heavy_check_mark:                                                                                                                                                                 | The card, in cards                                                                                                                                                                 |
+| `missingInSet`                                                                                                                                                                     | *number*                                                                                                                                                                           | :heavy_check_mark:                                                                                                                                                                 | How many cards of the set the receiver lacks                                                                                                                                       |
+| `spare`                                                                                                                                                                            | *number*                                                                                                                                                                           | :heavy_check_mark:                                                                                                                                                                 | Copies the giver's badge does not need                                                                                                                                             |

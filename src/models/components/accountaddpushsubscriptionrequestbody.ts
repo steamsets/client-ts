@@ -3,6 +3,21 @@
  */
 
 import * as z from "zod/v4-mini";
+import { lazySchema as lazySchema$ } from "../../lib/schemas.js";
+import * as openEnums from "../../types/enums.js";
+import { OpenEnum } from "../../types/enums.js";
+
+/**
+ * The site whose service worker made the subscription; steamsets when unset
+ */
+export const Site = {
+  Steamsets: "steamsets",
+  Admin: "admin",
+} as const;
+/**
+ * The site whose service worker made the subscription; steamsets when unset
+ */
+export type Site = OpenEnum<typeof Site>;
 
 export type AccountAddPushSubscriptionRequestBody = {
   /**
@@ -18,16 +33,25 @@ export type AccountAddPushSubscriptionRequestBody = {
    */
   p256dh: string;
   /**
+   * The site whose service worker made the subscription; steamsets when unset
+   */
+  site?: Site | undefined;
+  /**
    * Names the device in the settings
    */
   userAgent?: string | undefined;
 };
 
 /** @internal */
+export const Site$outboundSchema: z.ZodMiniType<string, Site> =
+  /* @__PURE__ */ lazySchema$(() => openEnums.outboundSchema(Site));
+
+/** @internal */
 export type AccountAddPushSubscriptionRequestBody$Outbound = {
   auth: string;
   endpoint: string;
   p256dh: string;
+  site?: string | undefined;
   userAgent?: string | undefined;
 };
 
@@ -36,12 +60,15 @@ export const AccountAddPushSubscriptionRequestBody$outboundSchema:
   z.ZodMiniType<
     AccountAddPushSubscriptionRequestBody$Outbound,
     AccountAddPushSubscriptionRequestBody
-  > = z.object({
-    auth: z.string(),
-    endpoint: z.string(),
-    p256dh: z.string(),
-    userAgent: z.optional(z.string()),
-  });
+  > = /* @__PURE__ */ lazySchema$(() =>
+    z.object({
+      auth: z.string(),
+      endpoint: z.string(),
+      p256dh: z.string(),
+      site: z.optional(Site$outboundSchema),
+      userAgent: z.optional(z.string()),
+    })
+  );
 
 export function accountAddPushSubscriptionRequestBodyToJSON(
   accountAddPushSubscriptionRequestBody: AccountAddPushSubscriptionRequestBody,
