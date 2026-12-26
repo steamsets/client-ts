@@ -1,13 +1,13 @@
 # Status
 
-Only submissions with this status
+pending until staff approve it, then approved (the account is removed)
 
 ## Example Usage
 
 ```typescript
 import { Status } from "@steamsets/client-ts/models/components";
 
-let value: Status = "new";
+let value: Status = "approved";
 
 // Open enum: unrecognized values are captured as Unrecognized<string>
 ```
@@ -15,5 +15,5 @@ let value: Status = "new";
 ## Values
 
 ```typescript
-"all" | "new" | "triaged" | "planned" | "done" | "wont_fix" | Unrecognized<string>
+"pending" | "approved" | Unrecognized<string>
 ```

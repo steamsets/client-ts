@@ -8,11 +8,12 @@ import { AccountUpdateSettingsRequest } from "@steamsets/client-ts/models/operat
 let value: AccountUpdateSettingsRequest = {
   v1AccountUpdateSettingsRequestBody: {
     email: "steamsets@example.com",
-    hidden: true,
-    hiddenReason: "People keep messaging me about my badges",
     language: "en",
     nameEffect: "rainbow",
+    supporterStreak: 10,
     themeColor: "#FF5733",
+    tradeUrl:
+      "https://steamcommunity.com/tradeoffer/new/?partner=1216167888&token=AbC12xyz",
     vanity: "flo",
   },
 };

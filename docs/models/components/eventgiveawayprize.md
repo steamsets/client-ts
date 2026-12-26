@@ -1,0 +1,23 @@
+# EventGiveawayPrize
+
+## Example Usage
+
+```typescript
+import { EventGiveawayPrize } from "@steamsets/client-ts/models/components";
+
+let value: EventGiveawayPrize = {
+  id: "<id>",
+  position: 185732,
+  state: "claimed",
+};
+```
+
+## Fields
+
+| Field                                                                                                                                                   | Type                                                                                                                                                    | Required                                                                                                                                                | Description                                                                                                                                             |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `claimDeadline`                                                                                                                                         | *number*                                                                                                                                                | :heavy_minus_sign:                                                                                                                                      | When the holder's claim ends, in unix milliseconds; only while the prize is won.                                                                        |
+| `id`                                                                                                                                                    | *string*                                                                                                                                                | :heavy_check_mark:                                                                                                                                      | The prize's public id.                                                                                                                                  |
+| `position`                                                                                                                                              | *number*                                                                                                                                                | :heavy_check_mark:                                                                                                                                      | N/A                                                                                                                                                     |
+| `state`                                                                                                                                                 | [components.EventGiveawayPrizeState](../../models/components/eventgiveawayprizestate.md)                                                                | :heavy_check_mark:                                                                                                                                      | N/A                                                                                                                                                     |
+| `winnerRank`                                                                                                                                            | *number*                                                                                                                                                | :heavy_minus_sign:                                                                                                                                      | The holder's 1-based place in the ranking; absent before the draw and when void. A greater rank than before means the prize passed to the next entrant. |

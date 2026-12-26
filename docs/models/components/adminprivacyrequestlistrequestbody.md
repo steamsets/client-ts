@@ -1,0 +1,22 @@
+# AdminPrivacyRequestListRequestBody
+
+## Example Usage
+
+```typescript
+import { AdminPrivacyRequestListRequestBody } from "@steamsets/client-ts/models/components";
+
+let value: AdminPrivacyRequestListRequestBody = {
+  accountIds: [
+    1216167888,
+  ],
+};
+```
+
+## Fields
+
+| Field                                                                                                                                   | Type                                                                                                                                    | Required                                                                                                                                | Description                                                                                                                             | Example                                                                                                                                 |
+| --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `accountIds`                                                                                                                            | *number*[]                                                                                                                              | :heavy_minus_sign:                                                                                                                      | Only these accounts, at most 100. The admin turns a name, vanity or SteamID64 search into account ids. Total then counts the matches    | [<br/>1216167888<br/>]                                                                                                                  |
+| `limit`                                                                                                                                 | *number*                                                                                                                                | :heavy_minus_sign:                                                                                                                      | Rows per page                                                                                                                           | 50                                                                                                                                      |
+| `page`                                                                                                                                  | *number*                                                                                                                                | :heavy_minus_sign:                                                                                                                      | 1-based page number                                                                                                                     | 1                                                                                                                                       |
+| `status`                                                                                                                                | [components.AdminPrivacyRequestListRequestBodyStatus](../../models/components/adminprivacyrequestlistrequestbodystatus.md)              | :heavy_minus_sign:                                                                                                                      | Only requests with this status. all lists pending ones first, the one due soonest on top, then approved ones, the newest approval first | pending                                                                                                                                 |
