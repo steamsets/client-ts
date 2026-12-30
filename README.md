@@ -53,10 +53,13 @@ const steamSets = new SteamSets({
 });
 
 async function run() {
-  const result = await steamSets.account.addPushSubscription({
-    auth: "<value>",
-    endpoint: "<value>",
-    p256dh: "<value>",
+  const result = await steamSets.account.get({
+    accounts: [
+      "76561198842603734",
+      "882338006",
+      "steamsets",
+      "https://steamcommunity.com/id/gabelogannewell",
+    ],
   });
 
   console.log(result);
@@ -75,271 +78,82 @@ run();
 
 ### [Account](docs/sdks/account/README.md)
 
-* [addPushSubscription](docs/sdks/account/README.md#addpushsubscription) - Get push notifications in this browser
-* [archiveNotifications](docs/sdks/account/README.md#archivenotifications) - Archive notifications or move them back to the inbox
-* [bookmarkBadge](docs/sdks/account/README.md#bookmarkbadge) - Bookmark or unbookmark a badge
-* [compareBadges](docs/sdks/account/README.md#comparebadges) - Compare badge collections between accounts
-* [createConnection](docs/sdks/account/README.md#createconnection) - Create OAuth or domain connection
-* [createDeveloperApp](docs/sdks/account/README.md#createdeveloperapp) - Create developer application
-* [deleteConnection](docs/sdks/account/README.md#deleteconnection) - Delete OAuth or domain connection
-* [deleteDeveloperApp](docs/sdks/account/README.md#deletedeveloperapp) - Delete developer application
-* [deleteNotifications](docs/sdks/account/README.md#deletenotifications) - Delete notifications
-* [deleteSession](docs/sdks/account/README.md#deletesession) - Delete user session
-* [findFriendPath](docs/sdks/account/README.md#findfriendpath) - Find up to N shortest friend paths between two accounts
-* [getBadgeHeatmap](docs/sdks/account/README.md#getbadgeheatmap) - Get monthly badge crafting counts for an account
-* [getBadgeStats](docs/sdks/account/README.md#getbadgestats) - Get account badge statistics
-* [getDataPoints](docs/sdks/account/README.md#getdatapoints) - Get account data points for charts
-* [getInfo](docs/sdks/account/README.md#getinfo) - Get account profile information
-* [getNotificationSettings](docs/sdks/account/README.md#getnotificationsettings) - Get the account's notification settings
-* [getSession](docs/sdks/account/README.md#getsession) - Get user session information
-* [getSettings](docs/sdks/account/README.md#getsettings) - Get account settings
-* [getTrending](docs/sdks/account/README.md#gettrending) - Top accounts by unique viewers in a window
-* [getViewStats](docs/sdks/account/README.md#getviewstats) - Get profile view counts (24h/7d/30d × unique/total) for an account
-* [listApps](docs/sdks/account/README.md#listapps) - List account owned apps
-* [listBadgeBookmarks](docs/sdks/account/README.md#listbadgebookmarks) - List bookmarked badges
-* [listBadges](docs/sdks/account/README.md#listbadges) - List account badges
-* [listCardWatches](docs/sdks/account/README.md#listcardwatches) - List the trading cards the account watches
-* [listCraftedLevels](docs/sdks/account/README.md#listcraftedlevels) - List crafted badge levels
-* [listFriends](docs/sdks/account/README.md#listfriends) - List account friends
-* [listInventorySets](docs/sdks/account/README.md#listinventorysets) - List inventory sets
-* [listLeaderboardHistory](docs/sdks/account/README.md#listleaderboardhistory) - Get leaderboard history
-* [listNotifications](docs/sdks/account/README.md#listnotifications) - List the account's inbox or archive
-* [listOwnedBadges](docs/sdks/account/README.md#listownedbadges) - List owned badges
-* [listOwnedGroups](docs/sdks/account/README.md#listownedgroups) - List groups owned by account
-* [login](docs/sdks/account/README.md#login) - Login with Steam
-* [logout](docs/sdks/account/README.md#logout) - Logout from session
-* [markNotificationsRead](docs/sdks/account/README.md#marknotificationsread) - Mark notifications read or unread
-* [optOut](docs/sdks/account/README.md#optout) - Opt out of SteamSets (hide account and stop processing)
-* [queueInventoryRefresh](docs/sdks/account/README.md#queueinventoryrefresh) - Queue inventory refresh
-* [queueUpdate](docs/sdks/account/README.md#queueupdate) - Queue account update
-* [reconnectConnection](docs/sdks/account/README.md#reconnectconnection) - Reconnect OAuth connection
-* [refreshInventory](docs/sdks/account/README.md#refreshinventory) - Refresh inventory
-* [refreshSession](docs/sdks/account/README.md#refreshsession) - Refresh session token
-* [removePushSubscription](docs/sdks/account/README.md#removepushsubscription) - Stop push notifications on one device
-* [sendEmailVerification](docs/sdks/account/README.md#sendemailverification) - Send email verification
-* [sendTestPush](docs/sdks/account/README.md#sendtestpush) - Send a test push notification
-* [setWishlistWatch](docs/sdks/account/README.md#setwishlistwatch) - Watch every trading card on the wishlist
-* [subscribe](docs/sdks/account/README.md#subscribe) - Server-sent-events stream of per-account updates (queue status, view ticks, update progress).
-* [subscribeEmail](docs/sdks/account/README.md#subscribeemail) - Subscribe to email notifications
-* [updateConnection](docs/sdks/account/README.md#updateconnection) - Update OAuth connection
-* [updateDeveloperApp](docs/sdks/account/README.md#updatedeveloperapp) - Update developer application
-* [updateNotificationSettings](docs/sdks/account/README.md#updatenotificationsettings) - Turn notifications on or off per channel
-* [updateProgress](docs/sdks/account/README.md#updateprogress) - Get the live progress of an account's most recent update.
-* [updateRole](docs/sdks/account/README.md#updaterole) - Update account role
-* [updateSettings](docs/sdks/account/README.md#updatesettings) - Update account settings
-* [updateVanity](docs/sdks/account/README.md#updatevanity) - Update account vanity URL
-* [verifyConnection](docs/sdks/account/README.md#verifyconnection) - Verify OAuth connection
-* [verifyEmail](docs/sdks/account/README.md#verifyemail) - Verify email address
-* [watchCard](docs/sdks/account/README.md#watchcard) - Watch or stop watching a trading card
+* [get](docs/sdks/account/README.md#get) - Get Steam accounts
 
-### [Activity](docs/sdks/activity/README.md)
+#### [Account.LeaderboardHistory](docs/sdks/leaderboardhistory/README.md)
 
-* [listAccountFeed](docs/sdks/activity/README.md#listaccountfeed) - List the activity feed for a single account (profile timeline)
-* [listGlobalFeed](docs/sdks/activity/README.md#listglobalfeed) - List the global activity feed
-* [streamGlobalFeed](docs/sdks/activity/README.md#streamglobalfeed) - Live server-sent-events stream of the global activity feed
+* [list](docs/sdks/leaderboardhistory/README.md#list) - List an account's daily leaderboard history
 
-### [Admin](docs/sdks/admin/README.md)
+#### [Account.Me](docs/sdks/me/README.md)
 
-* [addSteamApiKey](docs/sdks/admin/README.md#addsteamapikey) - Add a Steam Web API key
-* [banPlayer](docs/sdks/admin/README.md#banplayer) - Ban a player from the configured game
-* [deleteSteamApiKey](docs/sdks/admin/README.md#deletesteamapikey) - Delete a Steam Web API key
-* [exportSteamApiKeys](docs/sdks/admin/README.md#exportsteamapikeys) - Export Steam Web API keys in plaintext
-* [findSteamApiKey](docs/sdks/admin/README.md#findsteamapikey) - Find a stored Steam Web API key by its plaintext
-* [getAccount](docs/sdks/admin/README.md#getaccount) - Get account for admin
-* [getPlayerBanStatus](docs/sdks/admin/README.md#getplayerbanstatus) - Get a player's game-ban status
-* [listHiddenAccounts](docs/sdks/admin/README.md#listhiddenaccounts) - List hidden, opted-out and restricted accounts
-* [listSteamApiKeys](docs/sdks/admin/README.md#liststeamapikeys) - List Steam Web API keys
-* [listUsers](docs/sdks/admin/README.md#listusers) - List new and active users
-* [restrictAccount](docs/sdks/admin/README.md#restrictaccount) - Restrict an account: hide it site-wide and lock it out of login
-* [revealSteamApiKey](docs/sdks/admin/README.md#revealsteamapikey) - Reveal a Steam Web API key
-* [testSteamApiKey](docs/sdks/admin/README.md#teststeamapikey) - Test a Steam Web API key against Steam
-* [unbanPlayer](docs/sdks/admin/README.md#unbanplayer) - Remove a player's game ban
-* [updateAccount](docs/sdks/admin/README.md#updateaccount) - Update staff-managed account fields (custom donations, staff note)
-* [updateCosmetics](docs/sdks/admin/README.md#updatecosmetics) - Update an account's vanity, theme color and name effect
-* [updateResources](docs/sdks/admin/README.md#updateresources) - Update account resources
-* [updateRoleOverride](docs/sdks/admin/README.md#updateroleoverride) - Set or remove a tier role override for an account
-* [updateRoles](docs/sdks/admin/README.md#updateroles) - Update account roles
-
-#### [Admin.Maintenance](docs/sdks/steamsetsmaintenance/README.md)
-
-* [create](docs/sdks/steamsetsmaintenance/README.md#create) - Create a maintenance event
-* [delete](docs/sdks/steamsetsmaintenance/README.md#delete) - Hard-delete a maintenance event
-* [list](docs/sdks/steamsetsmaintenance/README.md#list) - Admin: list every maintenance event including disabled and scheduled
-* [update](docs/sdks/steamsetsmaintenance/README.md#update) - Update a maintenance event (any subset of fields)
-
-#### [Admin.Submissions](docs/sdks/steamsetssubmissions/README.md)
-
-* [list](docs/sdks/steamsetssubmissions/README.md#list) - List bug reports, feature requests and feedback
-* [update](docs/sdks/steamsetssubmissions/README.md#update) - Set the status of a submission and answer the reporter
-
-### [Analytics](docs/sdks/analytics/README.md)
-
-* [trackEvent](docs/sdks/analytics/README.md#trackevent) - Track a frontend-only analytics event (profile view, search). Frontend API key + logged-in users only.
+* [listAppIds](docs/sdks/me/README.md#listappids) - List the apps you own
+* [listBadges](docs/sdks/me/README.md#listbadges) - List your crafted badges
+* [listInventorySets](docs/sdks/me/README.md#listinventorysets) - List the card sets in your inventory
+* [refreshInventory](docs/sdks/me/README.md#refreshinventory) - Refresh your inventory
 
 ### [App](docs/sdks/app/README.md)
 
-* [queueUpdate](docs/sdks/app/README.md#queueupdate) - Queue app update
+* [get](docs/sdks/app/README.md#get) - Get the trading card badges of apps
+* [list](docs/sdks/app/README.md#list) - List every app with trading cards
 
-### [Apps](docs/sdks/apps/README.md)
+#### [App.BadgesFile](docs/sdks/badgesfile/README.md)
 
-* [listBadges](docs/sdks/apps/README.md#listbadges) - List app badges
-* [listOwners](docs/sdks/apps/README.md#listowners) - List accounts that own an app (highest playtime first). Donator perk — page size scales with Patreon tier.
+* [get](docs/sdks/badgesfile/README.md#get) - Download every app's card count and name
+
+#### [App.BadgesSlimFile](docs/sdks/badgesslimfile/README.md)
+
+* [get](docs/sdks/badgesslimfile/README.md#get) - Download every app's card count
 
 ### [Badge](docs/sdks/badge/README.md)
 
-* [streamPricing](docs/sdks/badge/README.md#streampricing) - Server-sent-events stream of badge pricing ticks. Forwards every tick — filter client-side.
+* [list](docs/sdks/badge/README.md#list) - List and search badges
 
-### [Badges](docs/sdks/badges/README.md)
+### [Bot](docs/sdks/bot/README.md)
 
-* [claimTagReviews](docs/sdks/badges/README.md#claimtagreviews) - Claim badge tag reviews
-* [getTags](docs/sdks/badges/README.md#gettags) - Get a badge's tags for editing
-* [listCrafters](docs/sdks/badges/README.md#listcrafters) - List accounts that own a badge (earliest completion first). Donator perk — page size scales with Patreon tier.
-* [listTags](docs/sdks/badges/README.md#listtags) - List badge tags
-* [reviseTagReview](docs/sdks/badges/README.md#revisetagreview) - Revise a completed badge tag review
-* [setTags](docs/sdks/badges/README.md#settags) - Replace a badge's tags
-* [submitTagReview](docs/sdks/badges/README.md#submittagreview) - Submit a badge tag review
-
-### [Donate](docs/sdks/donate/README.md)
-
-* [getGoal](docs/sdks/donate/README.md#getgoal) - Get this month's donation goal progress
-
-### [Exchange](docs/sdks/exchange/README.md)
-
-* [cardPrices](docs/sdks/exchange/README.md#cardprices) - Read market prices for cards by class id
-* [classifyInventory](docs/sdks/exchange/README.md#classifyinventory) - Classify an inventory for the card exchange
+* [push](docs/sdks/bot/README.md#push) - Push a bot's status, prices, stock and features
 
 ### [Group](docs/sdks/group/README.md)
 
-* [queueUpdate](docs/sdks/group/README.md#queueupdate) - Queue group update
+* [get](docs/sdks/group/README.md#get) - Get Steam groups by id
+
+### [Inventory](docs/sdks/inventory/README.md)
+
+* [list](docs/sdks/inventory/README.md#list) - List the items in an account's inventory
 
 ### [Item](docs/sdks/item/README.md)
 
-* [findOwners](docs/sdks/item/README.md#findowners) - Find owners of one or more trading cards or booster packs. Friend paths from the requester are included for logged-in callers.
+* [get](docs/sdks/item/README.md#get) - Get trading items by class id or app
 
-### [Kv](docs/sdks/kv/README.md)
+### [Leaderboard.Accounts](docs/sdks/accounts/README.md)
 
-* [delete](docs/sdks/kv/README.md#delete) - Delete a user's key/value entry
-* [list](docs/sdks/kv/README.md#list) - List a user's stored key/value entries
-* [set](docs/sdks/kv/README.md#set) - Set a user's key/value entry
+* [list](docs/sdks/accounts/README.md#list) - List the accounts of a leaderboard
 
-### [Leaderboard](docs/sdks/leaderboard/README.md)
+### [Leaderboard.Changes](docs/sdks/changes/README.md)
 
-* [getAccount](docs/sdks/leaderboard/README.md#getaccount) - Get account leaderboard
-* [getBucketLeaders](docs/sdks/leaderboard/README.md#getbucketleaders) - Get the top account in each value bucket
-* [getChanges](docs/sdks/leaderboard/README.md#getchanges) - Top movers in a windowed delta on a leaderboard
-* [getGroup](docs/sdks/leaderboard/README.md#getgroup) - Get group leaderboard
-* [getLowestRanks](docs/sdks/leaderboard/README.md#getlowestranks) - Get lowest ranked accounts
-* [previewAccountRank](docs/sdks/leaderboard/README.md#previewaccountrank) - Preview account rank
+* [list](docs/sdks/changes/README.md#list) - List the biggest changes on a leaderboard
 
-### [Leaderboards](docs/sdks/leaderboards/README.md)
+### [Leaderboard.Groups](docs/sdks/groups/README.md)
 
-* [list](docs/sdks/leaderboards/README.md#list) - List leaderboard badges
+* [list](docs/sdks/groups/README.md#list) - List Steam groups by members
 
-### [Maintenance](docs/sdks/maintenance/README.md)
+### [Leaderboard.Ranks](docs/sdks/ranks/README.md)
 
-* [list](docs/sdks/maintenance/README.md#list) - List currently active maintenance events
+* [get](docs/sdks/ranks/README.md#get) - Get the ranks of accounts on a leaderboard
 
-### [Packs](docs/sdks/packs/README.md)
+### [Leaderboard.Scores](docs/sdks/scores/README.md)
 
-* [open](docs/sdks/packs/README.md#open) - Open the booster pack on the 404 page
+* [rank](docs/sdks/scores/README.md#rank) - Rank scores on a leaderboard
 
-### [Search](docs/sdks/search/README.md)
+### [Tag](docs/sdks/tag/README.md)
 
-* [getTrending](docs/sdks/search/README.md#gettrending) - Top search queries in a window, by unique searcher count
+* [list](docs/sdks/tag/README.md#list) - List every badge tag
 
-### [Site](docs/sdks/site/README.md)
+### [Website](docs/sdks/website/README.md)
 
-* [subscribe](docs/sdks/site/README.md#subscribe) - Server-sent-events stream of site-wide broadcasts (maintenance, announcements, etc).
-
-### [Staff](docs/sdks/staff/README.md)
-
-* [list](docs/sdks/staff/README.md#list) - List staff members
-
-### [Stats](docs/sdks/stats/README.md)
-
-* [get](docs/sdks/stats/README.md#get) - Get platform statistics
-* [subscribe](docs/sdks/stats/README.md#subscribe) - Server-sent-events stream of platform stats. Emits a snapshot, then deltas as the queues commit them.
-
-### [Submissions](docs/sdks/submissions/README.md)
-
-* [create](docs/sdks/submissions/README.md#create) - Send a bug report, profile report, feature request or feedback
-* [listMine](docs/sdks/submissions/README.md#listmine) - List the reports the signed-in account sent
+* [push](docs/sdks/website/README.md#push) - Push a website's status, market and coins
 
 </details>
 <!-- End Available Resources and Operations [operations] -->
-
-<!-- Start Server-sent event streaming [eventstream] -->
-## Server-sent event streaming
-
-[Server-sent events][mdn-sse] are used to stream content from certain
-operations. These operations will expose the stream as an async iterable that
-can be consumed using a [`for await...of`][mdn-for-await-of] loop. The loop will
-terminate when the server no longer has any events to send and closes the
-underlying connection.
-
-```typescript
-import { SteamSets } from "@steamsets/client-ts";
-
-const steamSets = new SteamSets({
-  token: "<YOUR_BEARER_TOKEN_HERE>",
-});
-
-async function run() {
-  const result = await steamSets.account.subscribe({
-    accountId: 442779,
-  });
-
-  if (result.serverSentEvents == null) {
-    throw new Error("failed to create stream: received null value");
-  }
-  for await (const event of result.serverSentEvents) {
-    console.log(event);
-  }
-}
-
-run();
-
-```
-
-[mdn-sse]: https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events
-[mdn-for-await-of]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for-await...of
-<!-- End Server-sent event streaming [eventstream] -->
-
-<!-- Start Pagination [pagination] -->
-## Pagination
-
-Some of the endpoints in this SDK support pagination. To use pagination, you
-make your SDK calls as usual, but the returned response object will also be an
-async iterable that can be consumed using the [`for await...of`][for-await-of]
-syntax.
-
-[for-await-of]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for-await...of
-
-Here's an example of one such pagination call:
-
-```typescript
-import { SteamSets } from "@steamsets/client-ts";
-
-const steamSets = new SteamSets({
-  token: "<YOUR_BEARER_TOKEN_HERE>",
-});
-
-async function run() {
-  const result = await steamSets.account.compareBadges({
-    accounts: [
-      {},
-    ],
-  });
-
-  for await (const page of result) {
-    console.log(page);
-  }
-}
-
-run();
-
-```
-<!-- End Pagination [pagination] -->
 
 <!-- Start Retries [retries] -->
 ## Retries
@@ -355,10 +169,13 @@ const steamSets = new SteamSets({
 });
 
 async function run() {
-  const result = await steamSets.account.addPushSubscription({
-    auth: "<value>",
-    endpoint: "<value>",
-    p256dh: "<value>",
+  const result = await steamSets.account.get({
+    accounts: [
+      "76561198842603734",
+      "882338006",
+      "steamsets",
+      "https://steamcommunity.com/id/gabelogannewell",
+    ],
   }, {
     retries: {
       strategy: "backoff",
@@ -398,10 +215,13 @@ const steamSets = new SteamSets({
 });
 
 async function run() {
-  const result = await steamSets.account.addPushSubscription({
-    auth: "<value>",
-    endpoint: "<value>",
-    p256dh: "<value>",
+  const result = await steamSets.account.get({
+    accounts: [
+      "76561198842603734",
+      "882338006",
+      "steamsets",
+      "https://steamcommunity.com/id/gabelogannewell",
+    ],
   });
 
   console.log(result);
@@ -435,10 +255,13 @@ const steamSets = new SteamSets({
 
 async function run() {
   try {
-    const result = await steamSets.account.addPushSubscription({
-      auth: "<value>",
-      endpoint: "<value>",
-      p256dh: "<value>",
+    const result = await steamSets.account.get({
+      accounts: [
+        "76561198842603734",
+        "882338006",
+        "steamsets",
+        "https://steamcommunity.com/id/gabelogannewell",
+      ],
     });
 
     console.log(result);
@@ -469,7 +292,7 @@ run();
 ### Error Classes
 **Primary errors:**
 * [`SteamSetsError`](./src/models/errors/steamsetserror.ts): The base class for HTTP error responses.
-  * [`ErrorModel`](./src/models/errors/errormodel.ts): *
+  * [`ErrorModel`](./src/models/errors/errormodel.ts): Generic error.
 
 <details><summary>Less common errors (6)</summary>
 
@@ -487,8 +310,6 @@ run();
 * [`ResponseValidationError`](./src/models/errors/responsevalidationerror.ts): Type mismatch between the data returned from the server and the structure expected by the SDK. See `error.rawValue` for the raw value and `error.pretty()` for a nicely formatted multi-line string.
 
 </details>
-
-\* Check [the method documentation](#available-resources-and-operations) to see if the error is applicable.
 <!-- End Error Handling [errors] -->
 
 <!-- Start Server Selection [server] -->
@@ -514,10 +335,13 @@ const steamSets = new SteamSets({
 });
 
 async function run() {
-  const result = await steamSets.account.addPushSubscription({
-    auth: "<value>",
-    endpoint: "<value>",
-    p256dh: "<value>",
+  const result = await steamSets.account.get({
+    accounts: [
+      "76561198842603734",
+      "882338006",
+      "steamsets",
+      "https://steamcommunity.com/id/gabelogannewell",
+    ],
   });
 
   console.log(result);
@@ -539,10 +363,13 @@ const steamSets = new SteamSets({
 });
 
 async function run() {
-  const result = await steamSets.account.addPushSubscription({
-    auth: "<value>",
-    endpoint: "<value>",
-    p256dh: "<value>",
+  const result = await steamSets.account.get({
+    accounts: [
+      "76561198842603734",
+      "882338006",
+      "steamsets",
+      "https://steamcommunity.com/id/gabelogannewell",
+    ],
   });
 
   console.log(result);
@@ -626,10 +453,13 @@ const steamSets = new SteamSets({
 });
 
 async function run() {
-  const result = await steamSets.account.addPushSubscription({
-    auth: "<value>",
-    endpoint: "<value>",
-    p256dh: "<value>",
+  const result = await steamSets.account.get({
+    accounts: [
+      "76561198842603734",
+      "882338006",
+      "steamsets",
+      "https://steamcommunity.com/id/gabelogannewell",
+    ],
   });
 
   console.log(result);
@@ -683,6 +513,26 @@ yarn add @steamsets/client-ts
 ## Requirements
 
 For supported JavaScript runtimes, please consult [RUNTIMES.md](RUNTIMES.md).
+
+### Lazy operation loading in Node.js
+
+The `/node` entry point and its lazy SDK classes are generated for every SDK. No `gen.yaml` flag is needed; Node.js applications opt in to loading operation functions on first use by changing their import:
+
+```typescript
+import { SteamSets } from "@steamsets/client-ts/node";
+
+const sdk = new SteamSets();
+```
+
+The `/node` entry point keeps the same method signatures, pagination behaviour, and response helpers. Operation modules load through dynamic imports when a method is called. Models and error classes are shared with the standard entry points, rather than bundled into separate copies.
+
+The standard package entry point and SDK subpaths retain their static imports. Keep using those entry points in browser bundles, including IIFE and UMD builds, to avoid dynamic-import chunks. Custom root exports may still load additional modules.
+
+The Node SDK classes live in `src/sdk/*.lazy.ts`. Custom code regions in the standard SDK classes are not copied to these classes; apply any required customisations to their separate regions. Accept-header enums have the same values, but their enum objects are specific to each entry point.
+
+Generated model schemas are constructed synchronously and cached on first use with either entry point. Importing a model does not construct its schema; parsing or inspecting a schema does. This does not require changing the configured Zod version.
+
+`Object.freeze`, `Object.seal`, and `Object.preventExtensions` construct the schema and apply to the cached Zod object. Zod's own restrictions on frozen schemas still apply, including methods that install properties on first access.
 <!-- End Requirements [requirements] -->
 
 <!-- Start Standalone functions [standalone-funcs] -->
@@ -700,126 +550,28 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 
 <summary>Available standalone functions</summary>
 
-- [`accountAddPushSubscription`](docs/sdks/account/README.md#addpushsubscription) - Get push notifications in this browser
-- [`accountArchiveNotifications`](docs/sdks/account/README.md#archivenotifications) - Archive notifications or move them back to the inbox
-- [`accountBookmarkBadge`](docs/sdks/account/README.md#bookmarkbadge) - Bookmark or unbookmark a badge
-- [`accountCompareBadges`](docs/sdks/account/README.md#comparebadges) - Compare badge collections between accounts
-- [`accountCreateConnection`](docs/sdks/account/README.md#createconnection) - Create OAuth or domain connection
-- [`accountCreateDeveloperApp`](docs/sdks/account/README.md#createdeveloperapp) - Create developer application
-- [`accountDeleteConnection`](docs/sdks/account/README.md#deleteconnection) - Delete OAuth or domain connection
-- [`accountDeleteDeveloperApp`](docs/sdks/account/README.md#deletedeveloperapp) - Delete developer application
-- [`accountDeleteNotifications`](docs/sdks/account/README.md#deletenotifications) - Delete notifications
-- [`accountDeleteSession`](docs/sdks/account/README.md#deletesession) - Delete user session
-- [`accountFindFriendPath`](docs/sdks/account/README.md#findfriendpath) - Find up to N shortest friend paths between two accounts
-- [`accountGetBadgeHeatmap`](docs/sdks/account/README.md#getbadgeheatmap) - Get monthly badge crafting counts for an account
-- [`accountGetBadgeStats`](docs/sdks/account/README.md#getbadgestats) - Get account badge statistics
-- [`accountGetDataPoints`](docs/sdks/account/README.md#getdatapoints) - Get account data points for charts
-- [`accountGetInfo`](docs/sdks/account/README.md#getinfo) - Get account profile information
-- [`accountGetNotificationSettings`](docs/sdks/account/README.md#getnotificationsettings) - Get the account's notification settings
-- [`accountGetSession`](docs/sdks/account/README.md#getsession) - Get user session information
-- [`accountGetSettings`](docs/sdks/account/README.md#getsettings) - Get account settings
-- [`accountGetTrending`](docs/sdks/account/README.md#gettrending) - Top accounts by unique viewers in a window
-- [`accountGetViewStats`](docs/sdks/account/README.md#getviewstats) - Get profile view counts (24h/7d/30d × unique/total) for an account
-- [`accountListApps`](docs/sdks/account/README.md#listapps) - List account owned apps
-- [`accountListBadgeBookmarks`](docs/sdks/account/README.md#listbadgebookmarks) - List bookmarked badges
-- [`accountListBadges`](docs/sdks/account/README.md#listbadges) - List account badges
-- [`accountListCardWatches`](docs/sdks/account/README.md#listcardwatches) - List the trading cards the account watches
-- [`accountListCraftedLevels`](docs/sdks/account/README.md#listcraftedlevels) - List crafted badge levels
-- [`accountListFriends`](docs/sdks/account/README.md#listfriends) - List account friends
-- [`accountListInventorySets`](docs/sdks/account/README.md#listinventorysets) - List inventory sets
-- [`accountListLeaderboardHistory`](docs/sdks/account/README.md#listleaderboardhistory) - Get leaderboard history
-- [`accountListNotifications`](docs/sdks/account/README.md#listnotifications) - List the account's inbox or archive
-- [`accountListOwnedBadges`](docs/sdks/account/README.md#listownedbadges) - List owned badges
-- [`accountListOwnedGroups`](docs/sdks/account/README.md#listownedgroups) - List groups owned by account
-- [`accountLogin`](docs/sdks/account/README.md#login) - Login with Steam
-- [`accountLogout`](docs/sdks/account/README.md#logout) - Logout from session
-- [`accountMarkNotificationsRead`](docs/sdks/account/README.md#marknotificationsread) - Mark notifications read or unread
-- [`accountOptOut`](docs/sdks/account/README.md#optout) - Opt out of SteamSets (hide account and stop processing)
-- [`accountQueueInventoryRefresh`](docs/sdks/account/README.md#queueinventoryrefresh) - Queue inventory refresh
-- [`accountQueueUpdate`](docs/sdks/account/README.md#queueupdate) - Queue account update
-- [`accountReconnectConnection`](docs/sdks/account/README.md#reconnectconnection) - Reconnect OAuth connection
-- [`accountRefreshInventory`](docs/sdks/account/README.md#refreshinventory) - Refresh inventory
-- [`accountRefreshSession`](docs/sdks/account/README.md#refreshsession) - Refresh session token
-- [`accountRemovePushSubscription`](docs/sdks/account/README.md#removepushsubscription) - Stop push notifications on one device
-- [`accountSendEmailVerification`](docs/sdks/account/README.md#sendemailverification) - Send email verification
-- [`accountSendTestPush`](docs/sdks/account/README.md#sendtestpush) - Send a test push notification
-- [`accountSetWishlistWatch`](docs/sdks/account/README.md#setwishlistwatch) - Watch every trading card on the wishlist
-- [`accountSubscribe`](docs/sdks/account/README.md#subscribe) - Server-sent-events stream of per-account updates (queue status, view ticks, update progress).
-- [`accountSubscribeEmail`](docs/sdks/account/README.md#subscribeemail) - Subscribe to email notifications
-- [`accountUpdateConnection`](docs/sdks/account/README.md#updateconnection) - Update OAuth connection
-- [`accountUpdateDeveloperApp`](docs/sdks/account/README.md#updatedeveloperapp) - Update developer application
-- [`accountUpdateNotificationSettings`](docs/sdks/account/README.md#updatenotificationsettings) - Turn notifications on or off per channel
-- [`accountUpdateProgress`](docs/sdks/account/README.md#updateprogress) - Get the live progress of an account's most recent update.
-- [`accountUpdateRole`](docs/sdks/account/README.md#updaterole) - Update account role
-- [`accountUpdateSettings`](docs/sdks/account/README.md#updatesettings) - Update account settings
-- [`accountUpdateVanity`](docs/sdks/account/README.md#updatevanity) - Update account vanity URL
-- [`accountVerifyConnection`](docs/sdks/account/README.md#verifyconnection) - Verify OAuth connection
-- [`accountVerifyEmail`](docs/sdks/account/README.md#verifyemail) - Verify email address
-- [`accountWatchCard`](docs/sdks/account/README.md#watchcard) - Watch or stop watching a trading card
-- [`activityListAccountFeed`](docs/sdks/activity/README.md#listaccountfeed) - List the activity feed for a single account (profile timeline)
-- [`activityListGlobalFeed`](docs/sdks/activity/README.md#listglobalfeed) - List the global activity feed
-- [`activityStreamGlobalFeed`](docs/sdks/activity/README.md#streamglobalfeed) - Live server-sent-events stream of the global activity feed
-- [`adminAddSteamApiKey`](docs/sdks/admin/README.md#addsteamapikey) - Add a Steam Web API key
-- [`adminBanPlayer`](docs/sdks/admin/README.md#banplayer) - Ban a player from the configured game
-- [`adminDeleteSteamApiKey`](docs/sdks/admin/README.md#deletesteamapikey) - Delete a Steam Web API key
-- [`adminExportSteamApiKeys`](docs/sdks/admin/README.md#exportsteamapikeys) - Export Steam Web API keys in plaintext
-- [`adminFindSteamApiKey`](docs/sdks/admin/README.md#findsteamapikey) - Find a stored Steam Web API key by its plaintext
-- [`adminGetAccount`](docs/sdks/admin/README.md#getaccount) - Get account for admin
-- [`adminGetPlayerBanStatus`](docs/sdks/admin/README.md#getplayerbanstatus) - Get a player's game-ban status
-- [`adminListHiddenAccounts`](docs/sdks/admin/README.md#listhiddenaccounts) - List hidden, opted-out and restricted accounts
-- [`adminListSteamApiKeys`](docs/sdks/admin/README.md#liststeamapikeys) - List Steam Web API keys
-- [`adminListUsers`](docs/sdks/admin/README.md#listusers) - List new and active users
-- [`adminMaintenanceCreate`](docs/sdks/steamsetsmaintenance/README.md#create) - Create a maintenance event
-- [`adminMaintenanceDelete`](docs/sdks/steamsetsmaintenance/README.md#delete) - Hard-delete a maintenance event
-- [`adminMaintenanceList`](docs/sdks/steamsetsmaintenance/README.md#list) - Admin: list every maintenance event including disabled and scheduled
-- [`adminMaintenanceUpdate`](docs/sdks/steamsetsmaintenance/README.md#update) - Update a maintenance event (any subset of fields)
-- [`adminRestrictAccount`](docs/sdks/admin/README.md#restrictaccount) - Restrict an account: hide it site-wide and lock it out of login
-- [`adminRevealSteamApiKey`](docs/sdks/admin/README.md#revealsteamapikey) - Reveal a Steam Web API key
-- [`adminSubmissionsList`](docs/sdks/steamsetssubmissions/README.md#list) - List bug reports, feature requests and feedback
-- [`adminSubmissionsUpdate`](docs/sdks/steamsetssubmissions/README.md#update) - Set the status of a submission and answer the reporter
-- [`adminTestSteamApiKey`](docs/sdks/admin/README.md#teststeamapikey) - Test a Steam Web API key against Steam
-- [`adminUnbanPlayer`](docs/sdks/admin/README.md#unbanplayer) - Remove a player's game ban
-- [`adminUpdateAccount`](docs/sdks/admin/README.md#updateaccount) - Update staff-managed account fields (custom donations, staff note)
-- [`adminUpdateCosmetics`](docs/sdks/admin/README.md#updatecosmetics) - Update an account's vanity, theme color and name effect
-- [`adminUpdateResources`](docs/sdks/admin/README.md#updateresources) - Update account resources
-- [`adminUpdateRoleOverride`](docs/sdks/admin/README.md#updateroleoverride) - Set or remove a tier role override for an account
-- [`adminUpdateRoles`](docs/sdks/admin/README.md#updateroles) - Update account roles
-- [`analyticsTrackEvent`](docs/sdks/analytics/README.md#trackevent) - Track a frontend-only analytics event (profile view, search). Frontend API key + logged-in users only.
-- [`appQueueUpdate`](docs/sdks/app/README.md#queueupdate) - Queue app update
-- [`appsListBadges`](docs/sdks/apps/README.md#listbadges) - List app badges
-- [`appsListOwners`](docs/sdks/apps/README.md#listowners) - List accounts that own an app (highest playtime first). Donator perk — page size scales with Patreon tier.
-- [`badgesClaimTagReviews`](docs/sdks/badges/README.md#claimtagreviews) - Claim badge tag reviews
-- [`badgesGetTags`](docs/sdks/badges/README.md#gettags) - Get a badge's tags for editing
-- [`badgesListCrafters`](docs/sdks/badges/README.md#listcrafters) - List accounts that own a badge (earliest completion first). Donator perk — page size scales with Patreon tier.
-- [`badgesListTags`](docs/sdks/badges/README.md#listtags) - List badge tags
-- [`badgesReviseTagReview`](docs/sdks/badges/README.md#revisetagreview) - Revise a completed badge tag review
-- [`badgesSetTags`](docs/sdks/badges/README.md#settags) - Replace a badge's tags
-- [`badgesSubmitTagReview`](docs/sdks/badges/README.md#submittagreview) - Submit a badge tag review
-- [`badgeStreamPricing`](docs/sdks/badge/README.md#streampricing) - Server-sent-events stream of badge pricing ticks. Forwards every tick — filter client-side.
-- [`donateGetGoal`](docs/sdks/donate/README.md#getgoal) - Get this month's donation goal progress
-- [`exchangeCardPrices`](docs/sdks/exchange/README.md#cardprices) - Read market prices for cards by class id
-- [`exchangeClassifyInventory`](docs/sdks/exchange/README.md#classifyinventory) - Classify an inventory for the card exchange
-- [`groupQueueUpdate`](docs/sdks/group/README.md#queueupdate) - Queue group update
-- [`itemFindOwners`](docs/sdks/item/README.md#findowners) - Find owners of one or more trading cards or booster packs. Friend paths from the requester are included for logged-in callers.
-- [`kvDelete`](docs/sdks/kv/README.md#delete) - Delete a user's key/value entry
-- [`kvList`](docs/sdks/kv/README.md#list) - List a user's stored key/value entries
-- [`kvSet`](docs/sdks/kv/README.md#set) - Set a user's key/value entry
-- [`leaderboardGetAccount`](docs/sdks/leaderboard/README.md#getaccount) - Get account leaderboard
-- [`leaderboardGetBucketLeaders`](docs/sdks/leaderboard/README.md#getbucketleaders) - Get the top account in each value bucket
-- [`leaderboardGetChanges`](docs/sdks/leaderboard/README.md#getchanges) - Top movers in a windowed delta on a leaderboard
-- [`leaderboardGetGroup`](docs/sdks/leaderboard/README.md#getgroup) - Get group leaderboard
-- [`leaderboardGetLowestRanks`](docs/sdks/leaderboard/README.md#getlowestranks) - Get lowest ranked accounts
-- [`leaderboardPreviewAccountRank`](docs/sdks/leaderboard/README.md#previewaccountrank) - Preview account rank
-- [`leaderboardsList`](docs/sdks/leaderboards/README.md#list) - List leaderboard badges
-- [`maintenanceList`](docs/sdks/maintenance/README.md#list) - List currently active maintenance events
-- [`packsOpen`](docs/sdks/packs/README.md#open) - Open the booster pack on the 404 page
-- [`searchGetTrending`](docs/sdks/search/README.md#gettrending) - Top search queries in a window, by unique searcher count
-- [`siteSubscribe`](docs/sdks/site/README.md#subscribe) - Server-sent-events stream of site-wide broadcasts (maintenance, announcements, etc).
-- [`staffList`](docs/sdks/staff/README.md#list) - List staff members
-- [`statsGet`](docs/sdks/stats/README.md#get) - Get platform statistics
-- [`statsSubscribe`](docs/sdks/stats/README.md#subscribe) - Server-sent-events stream of platform stats. Emits a snapshot, then deltas as the queues commit them.
-- [`submissionsCreate`](docs/sdks/submissions/README.md#create) - Send a bug report, profile report, feature request or feedback
-- [`submissionsListMine`](docs/sdks/submissions/README.md#listmine) - List the reports the signed-in account sent
+- [`accountGet`](docs/sdks/account/README.md#get) - Get Steam accounts
+- [`accountLeaderboardHistoryList`](docs/sdks/leaderboardhistory/README.md#list) - List an account's daily leaderboard history
+- [`accountMeListAppIds`](docs/sdks/me/README.md#listappids) - List the apps you own
+- [`accountMeListBadges`](docs/sdks/me/README.md#listbadges) - List your crafted badges
+- [`accountMeListInventorySets`](docs/sdks/me/README.md#listinventorysets) - List the card sets in your inventory
+- [`accountMeRefreshInventory`](docs/sdks/me/README.md#refreshinventory) - Refresh your inventory
+- [`appBadgesFileGet`](docs/sdks/badgesfile/README.md#get) - Download every app's card count and name
+- [`appBadgesSlimFileGet`](docs/sdks/badgesslimfile/README.md#get) - Download every app's card count
+- [`appGet`](docs/sdks/app/README.md#get) - Get the trading card badges of apps
+- [`appList`](docs/sdks/app/README.md#list) - List every app with trading cards
+- [`badgeList`](docs/sdks/badge/README.md#list) - List and search badges
+- [`botPush`](docs/sdks/bot/README.md#push) - Push a bot's status, prices, stock and features
+- [`groupGet`](docs/sdks/group/README.md#get) - Get Steam groups by id
+- [`inventoryList`](docs/sdks/inventory/README.md#list) - List the items in an account's inventory
+- [`itemGet`](docs/sdks/item/README.md#get) - Get trading items by class id or app
+- [`leaderboardAccountsList`](docs/sdks/accounts/README.md#list) - List the accounts of a leaderboard
+- [`leaderboardChangesList`](docs/sdks/changes/README.md#list) - List the biggest changes on a leaderboard
+- [`leaderboardGroupsList`](docs/sdks/groups/README.md#list) - List Steam groups by members
+- [`leaderboardRanksGet`](docs/sdks/ranks/README.md#get) - Get the ranks of accounts on a leaderboard
+- [`leaderboardScoresRank`](docs/sdks/scores/README.md#rank) - Rank scores on a leaderboard
+- [`tagList`](docs/sdks/tag/README.md#list) - List every badge tag
+- [`websitePush`](docs/sdks/website/README.md#push) - Push a website's status, market and coins
 
 </details>
 <!-- End Standalone functions [standalone-funcs] -->
@@ -854,8 +606,6 @@ const sdk = new SteamSets({ debugLogger: console });
   * [SDK Installation](#sdk-installation)
   * [SDK Example Usage](#sdk-example-usage)
   * [Available Resources and Operations](#available-resources-and-operations)
-  * [Server-sent event streaming](#server-sent-event-streaming)
-  * [Pagination](#pagination)
   * [Retries](#retries)
   * [Error Handling](#error-handling)
   * [Server Selection](#server-selection)

@@ -1,13 +1,13 @@
 # Privacy
 
-The privacy of the account
+Who can join, as Steam reports it.
 
 ## Example Usage
 
 ```typescript
 import { Privacy } from "@steamsets/client-ts/models/components";
 
-let value: Privacy = "public";
+let value: Privacy = "inviteOnly";
 
 // Open enum: unrecognized values are captured as Unrecognized<string>
 ```
@@ -15,5 +15,5 @@ let value: Privacy = "public";
 ## Values
 
 ```typescript
-"public" | "private" | "friends_only" | Unrecognized<string>
+"public" | "requestOnly" | "inviteOnly" | "hidden" | Unrecognized<string>
 ```

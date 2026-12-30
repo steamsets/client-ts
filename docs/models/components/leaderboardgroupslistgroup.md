@@ -1,0 +1,31 @@
+# LeaderboardGroupsListGroup
+
+## Example Usage
+
+```typescript
+import { LeaderboardGroupsListGroup } from "@steamsets/client-ts/models/components";
+
+let value: LeaderboardGroupsListGroup = {
+  avatar: "https://picsum.photos/seed/4cagQt5Q/3971/873",
+  foundedAt: new Date("2024-06-28T01:38:00.305Z"),
+  groupId: 42932846,
+  memberCount: 120000,
+  name: "SteamSets",
+  privacy: "public",
+  tag: "SETS",
+  vanity: "steamsets",
+};
+```
+
+## Fields
+
+| Field                                                                                                        | Type                                                                                                         | Required                                                                                                     | Description                                                                                                  | Example                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ |
+| `avatar`                                                                                                     | *string*                                                                                                     | :heavy_check_mark:                                                                                           | The Steam avatar hash.                                                                                       |                                                                                                              |
+| `foundedAt`                                                                                                  | [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)                | :heavy_check_mark:                                                                                           | N/A                                                                                                          |                                                                                                              |
+| `groupId`                                                                                                    | *number*                                                                                                     | :heavy_check_mark:                                                                                           | The Steam group id.                                                                                          | 42932846                                                                                                     |
+| `memberCount`                                                                                                | *number*                                                                                                     | :heavy_check_mark:                                                                                           | Members, the value the leaderboard sorts by.                                                                 | 120000                                                                                                       |
+| `name`                                                                                                       | *string*                                                                                                     | :heavy_check_mark:                                                                                           | N/A                                                                                                          | SteamSets                                                                                                    |
+| `privacy`                                                                                                    | [components.LeaderboardGroupsListGroupPrivacy](../../models/components/leaderboardgroupslistgroupprivacy.md) | :heavy_check_mark:                                                                                           | N/A                                                                                                          | public                                                                                                       |
+| `tag`                                                                                                        | *string*                                                                                                     | :heavy_check_mark:                                                                                           | N/A                                                                                                          | SETS                                                                                                         |
+| `vanity`                                                                                                     | *string*                                                                                                     | :heavy_check_mark:                                                                                           | The name in steamcommunity.com/groups/<vanity>.                                                              | steamsets                                                                                                    |

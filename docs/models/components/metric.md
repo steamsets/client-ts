@@ -1,13 +1,13 @@
 # Metric
 
-What to sort by. score = XP/playtime/badges depending on leaderboard. rank = leaderboard position.
+Sort by the change in score or in rank.
 
 ## Example Usage
 
 ```typescript
 import { Metric } from "@steamsets/client-ts/models/components";
 
-let value: Metric = "rank";
+let value: Metric = "score";
 
 // Open enum: unrecognized values are captured as Unrecognized<string>
 ```

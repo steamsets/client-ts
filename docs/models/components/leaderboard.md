@@ -1,13 +1,13 @@
 # Leaderboard
 
-The leaderboard of the best leaderboard
+The leaderboard.
 
 ## Example Usage
 
 ```typescript
 import { Leaderboard } from "@steamsets/client-ts/models/components";
 
-let value: Leaderboard = "points_given";
+let value: Leaderboard = "xp";
 
 // Open enum: unrecognized values are captured as Unrecognized<string>
 ```
@@ -15,5 +15,5 @@ let value: Leaderboard = "points_given";
 ## Values
 
 ```typescript
-"apps" | "app_playtime" | "app_valid_playtime" | "awards_given" | "awards_received" | "bans" | "game_bans" | "vac_bans" | "donations" | "foil_badges" | "normal_badges" | "badges" | "playtime" | "valid_playtime" | "points_given" | "points_received" | "steam_sets" | "xp" | Unrecognized<string>
+"xp" | "apps" | "badges" | "normalBadges" | "foilBadges" | "playtime" | "awardsGiven" | "awardsReceived" | "pointsGiven" | "pointsReceived" | "bans" | "vacBans" | "gameBans" | "steamSets" | Unrecognized<string>
 ```

@@ -1,11 +1,13 @@
 # Direction
 
+improvements lists the biggest gains, declines the biggest losses.
+
 ## Example Usage
 
 ```typescript
 import { Direction } from "@steamsets/client-ts/models/components";
 
-let value: Direction = "desc";
+let value: Direction = "improvements";
 
 // Open enum: unrecognized values are captured as Unrecognized<string>
 ```
@@ -13,5 +15,5 @@ let value: Direction = "desc";
 ## Values
 
 ```typescript
-"asc" | "desc" | Unrecognized<string>
+"improvements" | "declines" | Unrecognized<string>
 ```

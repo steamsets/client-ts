@@ -6,15 +6,52 @@ Steam item catalog and ownership lookups (trading cards, booster packs).
 
 ### Available Operations
 
-* [findOwners](#findowners) - Find owners of one or more trading cards or booster packs. Friend paths from the requester are included for logged-in callers.
+* [get](#get) - Get trading items by class id or app
 
-## findOwners
+## get
 
-Find owners of one or more trading cards or booster packs. Friend paths from the requester are included for logged-in callers.
+Returns trading items: cards, foils, booster packs, backgrounds and emoticons.
+
+## Request
+
+Send one of:
+
+- `classIds`: up to 100 Steam class ids. Items come back in request order.
+- `appIds`: up to 10 apps. Every item of each app comes back.
+
+Ids that match no item are in `missing.classIds` or `missing.appIds`.
+
+## Freshness
+
+Items follow steamsets.com within about a minute.
+
+## Cost
+
+Each item returned and each id that matches nothing uses one unit of the key's 20,000 daily units.
+
+## Example
+
+```json
+{
+  "items": [
+    {
+      "classId": 667924416,
+      "app": { "appId": 730, "name": "Counter-Strike 2" },
+      "name": "Phoenix",
+      "kind": "card",
+      "isFoil": false,
+      "isMarketable": true,
+      "priceCents": 9
+    }
+  ],
+  "missing": { "classIds": [], "appIds": [] }
+}
+```
+
 
 ### Example Usage
 
-<!-- UsageSnippet language="typescript" operationID="item.findOwners" method="post" path="/v1/item.findOwners" -->
+<!-- UsageSnippet language="typescript" operationID="item.get" method="post" path="/v1/item.get" -->
 ```typescript
 import { SteamSets } from "@steamsets/client-ts";
 
@@ -23,11 +60,12 @@ const steamSets = new SteamSets({
 });
 
 async function run() {
-  const result = await steamSets.item.findOwners({
-    itemIds: [
-      93791,
-      811107,
-      737160,
+  const result = await steamSets.item.get({
+    appIds: [
+      730,
+    ],
+    classIds: [
+      667924416,
     ],
   });
 
@@ -43,7 +81,7 @@ The standalone function version of this method:
 
 ```typescript
 import { SteamSetsCore } from "@steamsets/client-ts/core.js";
-import { itemFindOwners } from "@steamsets/client-ts/funcs/itemFindOwners.js";
+import { itemGet } from "@steamsets/client-ts/funcs/itemGet.js";
 
 // Use `SteamSetsCore` for best tree-shaking performance.
 // You can create one instance of it to use across an application.
@@ -52,18 +90,19 @@ const steamSets = new SteamSetsCore({
 });
 
 async function run() {
-  const res = await itemFindOwners(steamSets, {
-    itemIds: [
-      93791,
-      811107,
-      737160,
+  const res = await itemGet(steamSets, {
+    appIds: [
+      730,
+    ],
+    classIds: [
+      667924416,
     ],
   });
   if (res.ok) {
     const { value: result } = res;
     console.log(result);
   } else {
-    console.log("itemFindOwners failed:", res.error);
+    console.log("itemGet failed:", res.error);
   }
 }
 
@@ -74,19 +113,19 @@ run();
 
 | Parameter                                                                                                                                                                      | Type                                                                                                                                                                           | Required                                                                                                                                                                       | Description                                                                                                                                                                    |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `request`                                                                                                                                                                      | [components.FindOwnersRequestBody](../../models/components/findownersrequestbody.md)                                                                                           | :heavy_check_mark:                                                                                                                                                             | The request object to use for the request.                                                                                                                                     |
+| `request`                                                                                                                                                                      | [components.ItemGetRequestBody](../../models/components/itemgetrequestbody.md)                                                                                                 | :heavy_check_mark:                                                                                                                                                             | The request object to use for the request.                                                                                                                                     |
 | `options`                                                                                                                                                                      | RequestOptions                                                                                                                                                                 | :heavy_minus_sign:                                                                                                                                                             | Used to set various options for making HTTP requests.                                                                                                                          |
 | `options.fetchOptions`                                                                                                                                                         | [RequestInit](https://developer.mozilla.org/en-US/docs/Web/API/Request/Request#options)                                                                                        | :heavy_minus_sign:                                                                                                                                                             | Options that are passed to the underlying HTTP request. This can be used to inject extra headers for examples. All `Request` options, except `method` and `body`, are allowed. |
 | `options.retries`                                                                                                                                                              | [RetryConfig](../../lib/utils/retryconfig.md)                                                                                                                                  | :heavy_minus_sign:                                                                                                                                                             | Enables retrying HTTP requests under certain failure conditions.                                                                                                               |
 
 ### Response
 
-**Promise\<[operations.ItemFindOwnersResponse](../../models/operations/itemfindownersresponse.md)\>**
+**Promise\<[operations.ItemGetResponse](../../models/operations/itemgetresponse.md)\>**
 
 ### Errors
 
 | Error Type               | Status Code              | Content Type             |
 | ------------------------ | ------------------------ | ------------------------ |
-| errors.ErrorModel        | 400, 422                 | application/problem+json |
-| errors.ErrorModel        | 500, 503                 | application/problem+json |
+| errors.ErrorModel        | 400, 401, 422, 429       | application/problem+json |
+| errors.ErrorModel        | 500                      | application/problem+json |
 | errors.SDKError          | 4XX, 5XX                 | \*/\*                    |

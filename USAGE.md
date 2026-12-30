@@ -7,10 +7,13 @@ const steamSets = new SteamSets({
 });
 
 async function run() {
-  const result = await steamSets.account.addPushSubscription({
-    auth: "<value>",
-    endpoint: "<value>",
-    p256dh: "<value>",
+  const result = await steamSets.account.get({
+    accounts: [
+      "76561198842603734",
+      "882338006",
+      "steamsets",
+      "https://steamcommunity.com/id/gabelogannewell",
+    ],
   });
 
   console.log(result);

@@ -20,7 +20,7 @@ specific category of applications.
 
 ```typescript
 import { SteamSetsCore } from "@steamsets/client-ts/core.js";
-import { accountAddPushSubscription } from "@steamsets/client-ts/funcs/accountAddPushSubscription.js";
+import { accountGet } from "@steamsets/client-ts/funcs/accountGet.js";
 
 // Use `SteamSetsCore` for best tree-shaking performance.
 // You can create one instance of it to use across an application.
@@ -29,16 +29,19 @@ const steamSets = new SteamSetsCore({
 });
 
 async function run() {
-  const res = await accountAddPushSubscription(steamSets, {
-    auth: "<value>",
-    endpoint: "<value>",
-    p256dh: "<value>",
+  const res = await accountGet(steamSets, {
+    accounts: [
+      "76561198842603734",
+      "882338006",
+      "steamsets",
+      "https://steamcommunity.com/id/gabelogannewell",
+    ],
   });
   if (res.ok) {
     const { value: result } = res;
     console.log(result);
   } else {
-    console.log("accountAddPushSubscription failed:", res.error);
+    console.log("accountGet failed:", res.error);
   }
 }
 

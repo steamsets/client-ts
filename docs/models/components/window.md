@@ -1,13 +1,13 @@
 # Window
 
-Lookback window for trending compute. 24h is high-volatility (small samples); 7d is the default surface.
+How far back to compare. all compares each account's first daily snapshot with its latest.
 
 ## Example Usage
 
 ```typescript
 import { Window } from "@steamsets/client-ts/models/components";
 
-let value: Window = "30d";
+let value: Window = "week";
 
 // Open enum: unrecognized values are captured as Unrecognized<string>
 ```
@@ -15,5 +15,5 @@ let value: Window = "30d";
 ## Values
 
 ```typescript
-"24h" | "7d" | "30d" | Unrecognized<string>
+"day" | "week" | "month" | "quarter" | "year" | "all" | Unrecognized<string>
 ```
