@@ -1,13 +1,13 @@
 # AppPrivacy
 
-The privacy of the account
+Who may see your game details on Steam. Steam lists owned games only when they are public, so anything else means appIds is empty or old.
 
 ## Example Usage
 
 ```typescript
 import { AppPrivacy } from "@steamsets/client-ts/models/components";
 
-let value: AppPrivacy = "public";
+let value: AppPrivacy = "private";
 
 // Open enum: unrecognized values are captured as Unrecognized<string>
 ```
@@ -15,5 +15,5 @@ let value: AppPrivacy = "public";
 ## Values
 
 ```typescript
-"private" | "public" | "friends_only" | Unrecognized<string>
+"public" | "friendsOnly" | "private" | Unrecognized<string>
 ```

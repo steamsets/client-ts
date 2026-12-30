@@ -1,6 +1,6 @@
 # NameEffect
 
-Donator name effect, none when unset or the account no longer holds an entitling role
+The SteamSets name effect.
 
 ## Example Usage
 
@@ -15,5 +15,5 @@ let value: NameEffect = "rainbow";
 ## Values
 
 ```typescript
-"none" | "rainbow" | "glitch" | "shadow" | "neon" | "retro" | "stamped" | "shatter" | "typewriter" | "vaporwave" | "sunken" | Unrecognized<string>
+"none" | "rainbow" | "shadow" | "neon" | "shatter" | "vaporwave" | "stardust" | "cosmic" | "sakura" | "halo" | "molten" | "glass" | "amberGlint" | "amethystGlint" | "emeraldDepth" | "sapphireDepth" | "rubyFire" | "diamondFire" | "astralSky" | "nebulaSky" | "crown" | "lens" | "boost" | "deathSmoke" | "stasikRose" | "ownerCrown" | "staffVigil" | Unrecognized<string>
 ```

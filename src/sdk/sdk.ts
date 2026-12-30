@@ -4,27 +4,15 @@
 
 import { ClientSDK } from "../lib/sdks.js";
 import { Account } from "./account.js";
-import { Activity } from "./activity.js";
-import { Admin } from "./admin.js";
-import { Analytics } from "./analytics.js";
 import { App } from "./app.js";
-import { Apps } from "./apps.js";
 import { Badge } from "./badge.js";
-import { Badges } from "./badges.js";
-import { Donate } from "./donate.js";
-import { Exchange } from "./exchange.js";
+import { Bot } from "./bot.js";
 import { Group } from "./group.js";
+import { Inventory } from "./inventory.js";
 import { Item } from "./item.js";
-import { Kv } from "./kv.js";
 import { Leaderboard } from "./leaderboard.js";
-import { Leaderboards } from "./leaderboards.js";
-import { Maintenance } from "./maintenance.js";
-import { Packs } from "./packs.js";
-import { Search } from "./search.js";
-import { Site } from "./site.js";
-import { Staff } from "./staff.js";
-import { Stats } from "./stats.js";
-import { Submissions } from "./submissions.js";
+import { Tag } from "./tag.js";
+import { Website } from "./website.js";
 
 export class SteamSets extends ClientSDK {
   private _account?: Account;
@@ -32,34 +20,9 @@ export class SteamSets extends ClientSDK {
     return (this._account ??= new Account(this._options));
   }
 
-  private _activity?: Activity;
-  get activity(): Activity {
-    return (this._activity ??= new Activity(this._options));
-  }
-
-  private _admin?: Admin;
-  get admin(): Admin {
-    return (this._admin ??= new Admin(this._options));
-  }
-
-  private _analytics?: Analytics;
-  get analytics(): Analytics {
-    return (this._analytics ??= new Analytics(this._options));
-  }
-
-  private _apps?: Apps;
-  get apps(): Apps {
-    return (this._apps ??= new Apps(this._options));
-  }
-
   private _app?: App;
   get app(): App {
     return (this._app ??= new App(this._options));
-  }
-
-  private _badges?: Badges;
-  get badges(): Badges {
-    return (this._badges ??= new Badges(this._options));
   }
 
   private _badge?: Badge;
@@ -67,14 +30,9 @@ export class SteamSets extends ClientSDK {
     return (this._badge ??= new Badge(this._options));
   }
 
-  private _donate?: Donate;
-  get donate(): Donate {
-    return (this._donate ??= new Donate(this._options));
-  }
-
-  private _exchange?: Exchange;
-  get exchange(): Exchange {
-    return (this._exchange ??= new Exchange(this._options));
+  private _bot?: Bot;
+  get bot(): Bot {
+    return (this._bot ??= new Bot(this._options));
   }
 
   private _group?: Group;
@@ -82,14 +40,14 @@ export class SteamSets extends ClientSDK {
     return (this._group ??= new Group(this._options));
   }
 
+  private _inventory?: Inventory;
+  get inventory(): Inventory {
+    return (this._inventory ??= new Inventory(this._options));
+  }
+
   private _item?: Item;
   get item(): Item {
     return (this._item ??= new Item(this._options));
-  }
-
-  private _kv?: Kv;
-  get kv(): Kv {
-    return (this._kv ??= new Kv(this._options));
   }
 
   private _leaderboard?: Leaderboard;
@@ -97,43 +55,13 @@ export class SteamSets extends ClientSDK {
     return (this._leaderboard ??= new Leaderboard(this._options));
   }
 
-  private _leaderboards?: Leaderboards;
-  get leaderboards(): Leaderboards {
-    return (this._leaderboards ??= new Leaderboards(this._options));
+  private _tag?: Tag;
+  get tag(): Tag {
+    return (this._tag ??= new Tag(this._options));
   }
 
-  private _maintenance?: Maintenance;
-  get maintenance(): Maintenance {
-    return (this._maintenance ??= new Maintenance(this._options));
-  }
-
-  private _packs?: Packs;
-  get packs(): Packs {
-    return (this._packs ??= new Packs(this._options));
-  }
-
-  private _search?: Search;
-  get search(): Search {
-    return (this._search ??= new Search(this._options));
-  }
-
-  private _site?: Site;
-  get site(): Site {
-    return (this._site ??= new Site(this._options));
-  }
-
-  private _staff?: Staff;
-  get staff(): Staff {
-    return (this._staff ??= new Staff(this._options));
-  }
-
-  private _stats?: Stats;
-  get stats(): Stats {
-    return (this._stats ??= new Stats(this._options));
-  }
-
-  private _submissions?: Submissions;
-  get submissions(): Submissions {
-    return (this._submissions ??= new Submissions(this._options));
+  private _website?: Website;
+  get website(): Website {
+    return (this._website ??= new Website(this._options));
   }
 }
