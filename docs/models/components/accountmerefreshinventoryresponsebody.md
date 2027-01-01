@@ -8,7 +8,7 @@ import { AccountMeRefreshInventoryResponseBody } from "@steamsets/client-ts/mode
 let value: AccountMeRefreshInventoryResponseBody = {
   dollarSchema:
     "https://api.steamsets.com/schemas/AccountMeRefreshInventoryResponseBody.json",
-  nextRefreshAt: new Date("2024-01-29T22:20:27.463Z"),
+  nextRefreshAt: new Date("2025-01-29T21:42:26.781Z"),
 };
 ```
 

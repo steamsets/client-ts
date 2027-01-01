@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 95d4d11c-e322-4e38-9ede-6e6dcc472d64
 management:
-  docChecksum: 597a9fd1837343dcc1dce1d2771c33fc
+  docChecksum: 76040078a5bc62c2b892bc41a90aa6ef
   docVersion: 1.0.0
   speakeasyVersion: 1.814.8
   generationVersion: 2.973.9
-  releaseVersion: 0.39.0
-  configChecksum: 0d790187e9163cac2e1aa5b008d281cb
+  releaseVersion: 0.39.1
+  configChecksum: befb06cb9370dee9031b2f58c413ca9b
   repoURL: https://github.com/steamsets/client-ts.git
   installationURL: https://github.com/steamsets/client-ts
   published: true
 persistentEdits:
-  generation_id: cc5adb75-2879-4782-98e7-66f2219507fa
-  pristine_commit_hash: 7726c66032158ee9212cad6df0ec1d0ae44a7cca
-  pristine_tree_hash: 3660369699e3a3b6f1445281d95dae557afa269c
+  generation_id: b16cf5bb-75ad-4068-a082-5b2edb1267bf
+  pristine_commit_hash: ed0ab5ef94a3cacdb14033b27fb77bc298026f30
+  pristine_tree_hash: 3d2f016d91e87f3426b2803a4871289c2000178b
 features:
   go:
     additionalDependencies: 0.1.0
@@ -103,20 +103,20 @@ trackedFiles:
     pristine_git_object: 3816520ae1f5b9eab6b7ce780673c3ec9cf12f62
   docs/models/components/accountleaderboardhistorylistpoint.md:
     id: 5da113104f99
-    last_write_checksum: sha1:251105c8d5c3dbaef112855401b935a253c5c297
-    pristine_git_object: 1dab7a183ab8246525f42a1e1ba0b5b6d756989d
+    last_write_checksum: sha1:2855b06fbfec52f78b8a1bea684840d754249182
+    pristine_git_object: 4b4a8041645624552010d9a870ecfdf24b1b651f
   docs/models/components/accountleaderboardhistorylistrequestbody.md:
     id: 8fe6683c78c0
     last_write_checksum: sha1:cde80ca270881cf86705d2890a55cfe77f160ff2
     pristine_git_object: 6514c607c6ab689038d95d5dd9662ed43121c6e2
   docs/models/components/accountleaderboardhistorylistresponsebody.md:
     id: 571c2d4a2b47
-    last_write_checksum: sha1:b4cfda0efbe90ea3333dbffc7b886581bfac8edf
-    pristine_git_object: cfaf2de9009177c1cb6bfbf021821bab5cf3bdad
+    last_write_checksum: sha1:17ed6f1c27464ff18fe7ca2092e7aeefae331b33
+    pristine_git_object: 9588c6f87dd7e05f81d704f7f131bd705d77072b
   docs/models/components/accountmebadge.md:
     id: 3df6d4fbeb88
-    last_write_checksum: sha1:02c68f1fd37b810c6709110f9e71ef018c8b8335
-    pristine_git_object: 28968b86de5f703e86e4da29562b81875037dc7e
+    last_write_checksum: sha1:fc7396c6169a922d63dc2d21e9c378530a27d46d
+    pristine_git_object: 534f2ee9930eadb03fd9f80c3b4e13d91bb22f5b
   docs/models/components/accountmeinventorycard.md:
     id: d9f1466292f8
     last_write_checksum: sha1:a366389f0b84b254551791c1394b0fbfb2b9f6d5
@@ -143,24 +143,24 @@ trackedFiles:
     pristine_git_object: 24f57f10036b5235dbc503e50fbd0273bf1c49ad
   docs/models/components/accountmelistbadgesresponsebody.md:
     id: 416eea2b1e4d
-    last_write_checksum: sha1:275e10a48e6f37bddb81e244cd77603efa2735da
-    pristine_git_object: c3c3213db6394a2f698fe35fe332690171de71f7
+    last_write_checksum: sha1:f89ffdf9922ab59fd09924a182797a3844ef9987
+    pristine_git_object: 7aa89bed36a82af716fbc629e47ad852eabd0865
   docs/models/components/accountmelistinventorysetsrequestbody.md:
     id: 5c51900ae55b
     last_write_checksum: sha1:3617e3c1e3089d80c1cd1c791922c2f4208fa732
     pristine_git_object: 3b281a4e0545ea24b3d8ea3ec20794fd28b9fa31
   docs/models/components/accountmelistinventorysetsresponsebody.md:
     id: 04bcfe62a08c
-    last_write_checksum: sha1:a771ea1d1053853d426ba768268e7a7f40db7833
-    pristine_git_object: 5a6f55598571af76fdc1e3ee849f9da6068faf5d
+    last_write_checksum: sha1:af13fbc9e093e194dc160dbcddceff4194c30290
+    pristine_git_object: 22fb020cf8825ccba56d02e93faabf60bb7091e3
   docs/models/components/accountmerefreshinventoryrequestbody.md:
     id: 8a39ff0cd6c3
     last_write_checksum: sha1:d88e3ca68455e3605602fbe2bbdd77168483ee92
     pristine_git_object: d6630017d93dbfd02801849475b4cb6c22ef169f
   docs/models/components/accountmerefreshinventoryresponsebody.md:
     id: e13427f11d54
-    last_write_checksum: sha1:d072863ddb7d0540b53843ea9ede38ba14edf884
-    pristine_git_object: 7a6561c8df5606805a450f9f0ee1301846d4b0bf
+    last_write_checksum: sha1:4a74989cd5336ce90f0d629324ef5b831f3b334f
+    pristine_git_object: 15cf2ee812922f6e17d2a5c0fdfa849ecec7a40b
   docs/models/components/appgetapp.md:
     id: 42b7878ccfc9
     last_write_checksum: sha1:41ee2899a54a0bfb03f941a1ff256e6338cbcaad
@@ -191,8 +191,8 @@ trackedFiles:
     pristine_git_object: 140fc9310553bf6c40f5bb192dba5094a9b80b4e
   docs/models/components/appgetresponsebody.md:
     id: 7cf44e347e9e
-    last_write_checksum: sha1:7e8bfbf2cc29b865b9a7b592c3b23aca5721d943
-    pristine_git_object: c21a5d11d155675f4cf384b8045c1001b56658ae
+    last_write_checksum: sha1:6401db95a726438291ebb8ee68e6ef44582877fa
+    pristine_git_object: f60d30ee36873e7124dc875759908c399b43a243
   docs/models/components/applistapp.md:
     id: f9f699bb2e69
     last_write_checksum: sha1:a7a1c097113f44bba04d3e2a9e9e3d517204d8f9
@@ -335,8 +335,8 @@ trackedFiles:
     pristine_git_object: 98bf6ca17b9af288cf9334d9f41cea6510be7fb6
   docs/models/components/botpushresponsebody.md:
     id: 41b892d6dc52
-    last_write_checksum: sha1:4054e05b96a70ab25529de133d48ecf8309e594c
-    pristine_git_object: fe7c9b4951a292804cbf359f0d49f36da5d204ba
+    last_write_checksum: sha1:44fadbd9e27a5cfd676713fb56ce676d8c499976
+    pristine_git_object: 5c48ca9b976a4c0d3f0fe7f964e0512a06ae0cf2
   docs/models/components/botpushresponseissue.md:
     id: 726dd103ffc3
     last_write_checksum: sha1:f33e97ddbaab7daf2fb0e44e07dfc07bb42ad847
@@ -399,8 +399,8 @@ trackedFiles:
     pristine_git_object: 7870f704ac43e2a3fe6901f9d4046bc61637530e
   docs/models/components/inventorylistresponsebody.md:
     id: 82960a74dd43
-    last_write_checksum: sha1:77a882ea3c152278575984ecbfcf0e28707df456
-    pristine_git_object: 191b07d17ac080d130444df2bb54521051eee9b4
+    last_write_checksum: sha1:b2830b320f4c0deda6bd55ab75d60c7b3b891c1c
+    pristine_git_object: eec52fc6c13f71f28c50cb781e46ee05432010bc
   docs/models/components/is.md:
     id: 163e883faada
     last_write_checksum: sha1:ac988200b9a076a75c0b091c0e06e4815c68d0ae
@@ -451,28 +451,28 @@ trackedFiles:
     pristine_git_object: bfcea8fad365c79c8cc1e9a47196911443991a5e
   docs/models/components/leaderboardaccountslistrequestbody.md:
     id: 5440b2d3aadf
-    last_write_checksum: sha1:1b0aa59aaa0dee6e2ccb77f6ff43f3505c9623b2
-    pristine_git_object: 56543de3651e5d6b2f4c204536eaac760eda605c
+    last_write_checksum: sha1:49aeaa1e9c2c119e96f08c4713cefa8956efb43d
+    pristine_git_object: 0cdcbe3e82438be0066729a92e772a5308fae8c1
   docs/models/components/leaderboardaccountslistrequestbodyleaderboard.md:
     id: 976a7ee7f0bf
-    last_write_checksum: sha1:db7b3dfc852965acac0f6dc98ebdb09ebd23d71f
-    pristine_git_object: a8d2ddcb80bef96c3a0711de707dd03c0bddd4f6
+    last_write_checksum: sha1:587b6490ee807f062e69e3590aad29620cbb923c
+    pristine_git_object: 265596618289315a7fcae080d71ca20bce84b930
   docs/models/components/leaderboardaccountslistresponsebody.md:
     id: 09bf341883f9
-    last_write_checksum: sha1:27fd66f2649b81f07eebceba06d6d7ca8ffdcb80
-    pristine_git_object: f8438f620bfc7e8623a51acf341788d83e022192
+    last_write_checksum: sha1:e468ff9157277f5cd3148e1ab590ff33f5ff89b6
+    pristine_git_object: b126b4ca7bf92e8777ab79d209104fc2aa71fec4
   docs/models/components/leaderboardchangeslistchange.md:
     id: e052b84cc519
-    last_write_checksum: sha1:3ef9c7f4758dd7e3397ee990406e0b718415ce99
-    pristine_git_object: 13fccd3f533b3b51ebcd50e3fd6372330632b08b
+    last_write_checksum: sha1:0c0fd822b2370e28b4378f3c436cf8ffdb68a5e6
+    pristine_git_object: b3e07e4a3f6c70230f2d4dfc23d064f4198c2802
   docs/models/components/leaderboardchangeslistdelta.md:
     id: 6f9cadccf0fd
     last_write_checksum: sha1:00732bde3b711f5a9620de9b8a1523cdab2727fa
     pristine_git_object: c30bbd0716108237bb3b2de330a7b03173942e1a
   docs/models/components/leaderboardchangeslistpoint.md:
     id: 09cc64a88070
-    last_write_checksum: sha1:0582c66ac6338705d4be7685223b4c18775f5aeb
-    pristine_git_object: 71586488c67e25267fede71c79ab1d6dc28dff0f
+    last_write_checksum: sha1:e4d1b8feada39cbfff222461136ad799b46e7dbe
+    pristine_git_object: 2924592c9677f747f41642aef7858bdc437f1abf
   docs/models/components/leaderboardchangeslistrequestbody.md:
     id: c9007dc552f5
     last_write_checksum: sha1:0b4ce590511ae0c2f1e03d1f5ca9c5159fbda9a1
@@ -487,20 +487,20 @@ trackedFiles:
     pristine_git_object: 0a5cd42e28015501979a3e5607e9e0f2810a1a58
   docs/models/components/leaderboardgroupslistentry.md:
     id: 06fa0a266c78
-    last_write_checksum: sha1:02a0a92316acef2c9b6f00137030ed0799737165
-    pristine_git_object: 357dd0054f925b364eacb22d7a070daf9fd0fe5a
+    last_write_checksum: sha1:ce5c3d08133c43f87db587e724a7023e0f9a528b
+    pristine_git_object: f3908e7374e2be877f638b77c2171ee9c4e3866e
   docs/models/components/leaderboardgroupslistgroup.md:
     id: 238fb183e358
-    last_write_checksum: sha1:224e52b777b6ddf3d555b1b165f484d8f321316f
-    pristine_git_object: 1ececca20f0b2557fb0e4ef4b31f128d929f5fc2
+    last_write_checksum: sha1:21044c06d320109c3e77cf4edaf821c4eca72721
+    pristine_git_object: f4727f7df85aa354f6551d614470a01be20c2331
   docs/models/components/leaderboardgroupslistgroupprivacy.md:
     id: 36b79ee47ce4
     last_write_checksum: sha1:8142da257177b7681056c0d61cde9699a0a212c5
     pristine_git_object: 9226a166cabc364d62fa1483ae9999f72bdf399a
   docs/models/components/leaderboardgroupslistrequestbody.md:
     id: eeb0de9080a0
-    last_write_checksum: sha1:a90837823d3b63a43e08694aeb2a41a177a507e7
-    pristine_git_object: 84245c66aee3b4cacd1dcc1ca0258b992436f90a
+    last_write_checksum: sha1:d73df330b39a86ad34bdba9908ea70a7f2a258b8
+    pristine_git_object: 1228973ea3e71b8b9cf1dcbadb250ce361c9ac58
   docs/models/components/leaderboardgroupslistresponsebody.md:
     id: fe8273802dff
     last_write_checksum: sha1:f5a9e38380686b1cb4f23b2230141be9c04c4b26
@@ -511,48 +511,80 @@ trackedFiles:
     pristine_git_object: ae45d72f79ee9cbbd0ae35eae2b8fb8399651932
   docs/models/components/leaderboardranksgetrank.md:
     id: 872e75ba0625
-    last_write_checksum: sha1:c9adf78e0b8f143b03b8f8627a8af67a0c535110
-    pristine_git_object: 2afc8e9da57d2dbf3186c84aa3509a9449c72a81
+    last_write_checksum: sha1:25a2ae38f54271905ecc8b73f7e71624749b47d3
+    pristine_git_object: 56b30de4ec5873818c1efa04690752521f74766e
   docs/models/components/leaderboardranksgetrequestbody.md:
     id: ecedf14a65b2
-    last_write_checksum: sha1:3839c057e77bcca430a59a58ea8119e1047a78c3
-    pristine_git_object: 5a15780956e0a6bf40a1d2fc5fd8ab8c4627c854
+    last_write_checksum: sha1:8a024d6489ee01e949be0100d13ed5c742866e52
+    pristine_git_object: 80bf9b4ecd7bf5879276c93ba8723b5a865d3b65
   docs/models/components/leaderboardranksgetrequestbodyleaderboard.md:
     id: 649219e5de8f
-    last_write_checksum: sha1:7b83c987b280a04ca51cdf751670fa61676bb702
-    pristine_git_object: 63cc0f8ef0bb15806baceeaafa09cf7669fe27d7
+    last_write_checksum: sha1:2364ef64ab0cb085be8c0837e1624b78eac5a433
+    pristine_git_object: 52449a1ee8bfb6428862756c901a9eb6d2bdcb9f
   docs/models/components/leaderboardranksgetresponsebody.md:
     id: 1c3f2cce5d50
     last_write_checksum: sha1:b8fae65f7fe30415d8a27d333ae73a2d9cf8ee4f
     pristine_git_object: 447be4abc838ba97e879ef81923d619d6da52838
   docs/models/components/leaderboardrow.md:
     id: e3f42c4b5962
-    last_write_checksum: sha1:7747ec7d3bb5f338286856e5e735db02c88c3ae6
-    pristine_git_object: e3e8f354c4aef9c0aec06c8ea26e78224ccaf31f
+    last_write_checksum: sha1:e93bba0408aec7e3ac7abdea2d9f2cfc4b58c2b4
+    pristine_git_object: b878496e6810286ef7bd04367136cd0cefc3f524
   docs/models/components/leaderboardrowbadge.md:
     id: a2b90627e267
-    last_write_checksum: sha1:ab5155b3c1b010345d11eceac25d94c365ea85bb
-    pristine_git_object: fe54e18268cd89c739992ff007efb833df39c7ed
+    last_write_checksum: sha1:a40d627f3b2d740df6fa382c23d19047cc4542b6
+    pristine_git_object: 66f72f55b4457a983c086869bee78ff837482def
   docs/models/components/leaderboardscoresrankrank.md:
     id: 4827f8f7d75f
-    last_write_checksum: sha1:acdde49e37a07c486b526ea8dcd0612f5ee52885
-    pristine_git_object: ad27f073c9fb36b67fc55504d5b2b369799b47f0
+    last_write_checksum: sha1:7714f3468491041a5b11a62a0ad34e7141a25c51
+    pristine_git_object: c5bee4811d31d45388108031529cb7b4d34ff962
   docs/models/components/leaderboardscoresrankrequestbody.md:
     id: ef10a187d42c
-    last_write_checksum: sha1:d498bc9bd54830f3299e0af99ea65b331cf741e1
-    pristine_git_object: f584b0eac77cfbb65cfe7c0899712b00d613edcd
+    last_write_checksum: sha1:8cad29a18e911f5824ac6c7d736e879a15869984
+    pristine_git_object: e6328d89e31a42ecd010a936325053b5d4a44d4c
   docs/models/components/leaderboardscoresrankrequestbodyleaderboard.md:
     id: 7da49b7660f8
-    last_write_checksum: sha1:b1b223eb65cd72ed55cb4931c5bb14c78baa044f
-    pristine_git_object: 04ce77989f092247269ed5d9f72338fddbf1ea9c
+    last_write_checksum: sha1:69fc16ecb404eb1e9ad1820807bdbefed7b2a802
+    pristine_git_object: a3bbd8b783df777294f5bd91d52631b1e285bf10
   docs/models/components/leaderboardscoresrankresponsebody.md:
     id: 65f5a1595a3b
     last_write_checksum: sha1:3e7818d8e8719800e75a67450130937f733eac86
     pristine_git_object: 3a600c26f0d38ea4c031f45d38663efaaedb2ebb
+  docs/models/components/leaderboardthresholdslistrequestbody.md:
+    id: 7aab4828a0d6
+    last_write_checksum: sha1:20635f415dd596f717eaa9cabfa8e55a20de0d4a
+    pristine_git_object: fcff57a91285a82e357f203a9f6f37f41bc8e67f
+  docs/models/components/leaderboardthresholdslistrequestbodyleaderboard.md:
+    id: 9e32315b42dd
+    last_write_checksum: sha1:f66dc20477e6b895c47f87b4fe641ce5ac570662
+    pristine_git_object: 1c7d5706efc5b59f2cb6d8f8a0e743c35b87a49d
+  docs/models/components/leaderboardthresholdslistresponsebody.md:
+    id: 3f347cb80075
+    last_write_checksum: sha1:adb5c026117db59ddcc7293bb985e76a276bdc0c
+    pristine_git_object: dbc42dccf526b714ae892f2f508ce3844c02b900
+  docs/models/components/leaderboardthresholdslistthreshold.md:
+    id: 1392fe4d1706
+    last_write_checksum: sha1:c6942122ac38c6851c260a94e957c111ad2c6cd7
+    pristine_git_object: 631106b005e43f576f06abbfa3d6720e08e6ddd0
   docs/models/components/levelrange.md:
     id: 0be2baee36e9
     last_write_checksum: sha1:cfbe624cfcd119a2b25731f075aa41ea4486f441
     pristine_git_object: 5fcfa3d07d0f1614dfd835c7200b0873c7dd766f
+  docs/models/components/locationlistentry.md:
+    id: 86afd217df89
+    last_write_checksum: sha1:e2fa3329285c263fba177dd5a18a984ed89bb0e3
+    pristine_git_object: 385a4991c69a69d91c1bed1d6c5d1ba122df6329
+  docs/models/components/locationlistentrykind.md:
+    id: 69bc9cedb0d6
+    last_write_checksum: sha1:3b7ec5bbe90b3d29ce9ca480b06bc3f00f8eca51
+    pristine_git_object: d326d4fc3abaa27109aa82b58160c7d42ff3a686
+  docs/models/components/locationlistrequestbody.md:
+    id: 0bedee2ed300
+    last_write_checksum: sha1:fe66942caf0b45fc341b5cdeae0cebee70a65108
+    pristine_git_object: 496ab803b3ce9b2789049019e9febfefcf7e5893
+  docs/models/components/locationlistresponsebody.md:
+    id: ea8dad90ead9
+    last_write_checksum: sha1:6bdd9c49419f517cd86882189e11b75243283477
+    pristine_git_object: 35c57f56f5d901dc92d66bf8237f1c1ca776cf2f
   docs/models/components/metric.md:
     id: 1ff3d68b7005
     last_write_checksum: sha1:76d7d7fa6ddea0636aa5eaa967d022b93a591d01
@@ -671,8 +703,8 @@ trackedFiles:
     pristine_git_object: 7016b7ff81b250db939a745f3fbe0a4e9369f9b5
   docs/models/components/websitepushresponsebody.md:
     id: b469e4467922
-    last_write_checksum: sha1:c8ceaf3aa3e3578640f0f6c992f29212dbc6e3c7
-    pristine_git_object: 636abb7b014a8ee14bdb4e65404860a5a4b6f985
+    last_write_checksum: sha1:f7cdabbcbc9053fec046ad15d1e7d3b75d88c42a
+    pristine_git_object: 45fa7748e575193504eea554fdea7629ce9b487a
   docs/models/components/websitepushresponseissue.md:
     id: c4183cf33b27
     last_write_checksum: sha1:ed4c495f5c63904750b596234ea32a6aac679194
@@ -781,6 +813,14 @@ trackedFiles:
     id: 160d6f6998ac
     last_write_checksum: sha1:1fe2490180aa8a6c9302f03b4ab744c89a3614c4
     pristine_git_object: 933abfd967e252da92087077e46b5ae03986d50c
+  docs/models/operations/leaderboardthresholdslistresponse.md:
+    id: 6d2f9a7e6a48
+    last_write_checksum: sha1:131c3f6d384a7f45c571d32b338b9bc7a5691ede
+    pristine_git_object: 9adabac09c5e3d16bfddc812b838a03e4859c5f3
+  docs/models/operations/locationlistresponse.md:
+    id: d74b07246f61
+    last_write_checksum: sha1:afbebf3de581320b8725375d9ef6bd21989124ae
+    pristine_git_object: a212261449303a706e94e44f8022b605860d7f2c
   docs/models/operations/responsebody.md:
     id: 306a7d8429ef
     last_write_checksum: sha1:f2a70a8933a0303dca2559a96eb2cd8de5b1cd52
@@ -799,8 +839,8 @@ trackedFiles:
     pristine_git_object: da303cd291ddc685e05e45b176467e8e627e3a44
   docs/sdks/accounts/README.md:
     id: d6c754b1ca96
-    last_write_checksum: sha1:6445c15b76591d1f61f7ec959f3d3367b078db0b
-    pristine_git_object: 3c977a7dc0f24357340104f0064c28794d484a28
+    last_write_checksum: sha1:b22c1a02ade2ab6f23d6781617a578b3a493f84a
+    pristine_git_object: bd740df1ba8323a08e8b36059b4e3a34afbb176d
   docs/sdks/app/README.md:
     id: 2b997ad6a1a7
     last_write_checksum: sha1:427a5f477b9567bfbe50d94b5d07987b5847e848
@@ -831,8 +871,8 @@ trackedFiles:
     pristine_git_object: 856442f3e0f361e15929f39ba8dfdb5e177864b1
   docs/sdks/groups/README.md:
     id: 3336939a71e4
-    last_write_checksum: sha1:db7695e8d7f966a6317e4111fb91de3989b095a9
-    pristine_git_object: 603164888df473f43f4dfdbb19296004cda160fa
+    last_write_checksum: sha1:a4b29e040a7670af67836e03f01986e437a48b8d
+    pristine_git_object: 8035385a9903f50a9fa2e2aa9dea050ebca03933
   docs/sdks/inventory/README.md:
     id: b54dd8e030f2
     last_write_checksum: sha1:c70ba3538733b44bc104099ab070c38602bbd904
@@ -845,22 +885,30 @@ trackedFiles:
     id: 0ba56eabd637
     last_write_checksum: sha1:cd95280da4dcd5cc16b050b8d1a0a68b7d635356
     pristine_git_object: 9c5438e7c2156a7b1097d4a458af26d902190037
+  docs/sdks/location/README.md:
+    id: f174fc17f497
+    last_write_checksum: sha1:43f1acb12c7383e495ec012933850241a953f9fc
+    pristine_git_object: 7cef944b8a45a5c6e768f474c2973b17b2c2b258
   docs/sdks/me/README.md:
     id: 2fbc298ff7b3
     last_write_checksum: sha1:e214ad84e5d9a6a4e8dcadf1a889eb5766506163
     pristine_git_object: e1345ca29ed164871ba22b0bc397383ad9cf7444
   docs/sdks/ranks/README.md:
     id: 82fc9569f3d0
-    last_write_checksum: sha1:80fa3283cc62e98761b17f767cb3f7522c357db3
-    pristine_git_object: 833046c3647fb048eba83c3fbfb2e65caeba2cfb
+    last_write_checksum: sha1:33075fc80e8df20887bfd98302086e6b48449c40
+    pristine_git_object: 66e391481daa55cb9fd10dc2c1254ae56c431735
   docs/sdks/scores/README.md:
     id: 96f868da3e5e
-    last_write_checksum: sha1:c1cc21316d0fc1b74ff57cf5d2b81af4657136f0
-    pristine_git_object: 886f4c5b23f5b83922fdaba666db14caa6d67275
+    last_write_checksum: sha1:9c34314d3727a58ea6613d604ab2f9dcfab452ee
+    pristine_git_object: ec7cb620577b480b63898804c4c205dc102d07f3
   docs/sdks/tag/README.md:
     id: e36df12529f4
     last_write_checksum: sha1:f22676006ec04a52044d920148797ba821e8a61e
     pristine_git_object: 3822f884ee280711bb80c91fbc913c5d273a7441
+  docs/sdks/thresholds/README.md:
+    id: ffca0f417f54
+    last_write_checksum: sha1:ca6f385a3011956f33628eb74c9f4cbda42ca584
+    pristine_git_object: 5c9ae456a7bd59f5438478fbd917c1c9a89662bb
   docs/sdks/website/README.md:
     id: 1125fc96f107
     last_write_checksum: sha1:46c1c27eed2a40425d6301a8dcf0c864ea3d8e24
@@ -887,12 +935,12 @@ trackedFiles:
     pristine_git_object: 61d9c4b7a11fb38946490af37be9bace8300506a
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:afa7b9d6c48e0cf315ad1e49321f82de10c14be4
-    pristine_git_object: b722effa7186096df420af868164d8e310823654
+    last_write_checksum: sha1:133c9576a8e35488b289745c7cae23208d41c40d
+    pristine_git_object: 7030e18834e41767e95c592e9efda4195f34a1ae
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:9ba7025a4238a9491c0f564c1547fd4a8676ef5a
-    pristine_git_object: 609b245d7a206e816ca785a7a40290ef4ddac23d
+    last_write_checksum: sha1:f58e815977cf0474bbe832300bce8f3ebd7251ca
+    pristine_git_object: 637083740f87baa43adaeaba7e88f2b18bc8cef5
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:ee8e3cd72c5f196ebbca1bb6704a8e9e89261594
@@ -959,24 +1007,32 @@ trackedFiles:
     pristine_git_object: 543a00e1cbe50f4402277175d321d96ddee397bf
   src/funcs/leaderboardAccountsList.ts:
     id: 45a2e40dbcaa
-    last_write_checksum: sha1:cd7b6b985fdd6261de6a0420583bdfa4664a5964
-    pristine_git_object: 3d27011a747bba29a304765af37b89b54b0c7dea
+    last_write_checksum: sha1:3f30b313b0bdb1f797a61862303946717f7f8c4d
+    pristine_git_object: ccfc6291b7096fec62e84c53dd58e3612fbacba9
   src/funcs/leaderboardChangesList.ts:
     id: a2891ac2f8e3
     last_write_checksum: sha1:7eb2bb21f84c97bc116a8c2bf4512314b27dd742
     pristine_git_object: f6f83ecc4c398a06eae07193e21cd72cf2dea81c
   src/funcs/leaderboardGroupsList.ts:
     id: ddd75cf4dce6
-    last_write_checksum: sha1:39754239b6d10c02c72d158289c5b735d7cb3b96
-    pristine_git_object: 919b359292e9bb6bc7cfdec23478dead28549db2
+    last_write_checksum: sha1:3bc918dcd09de365c8e5cb3fc22347351fe15f63
+    pristine_git_object: 32f43387c5719ccfbfd97eb15dfeb5ddf872f091
   src/funcs/leaderboardRanksGet.ts:
     id: 99445b1e995b
-    last_write_checksum: sha1:1b77cb35e8a204214d693b917c1ca454dc501f01
-    pristine_git_object: 3a9d84ed6b6487463255afde3b21e26a0e524d45
+    last_write_checksum: sha1:1e58b93b648f2f7b1536dc58cb564912e322978d
+    pristine_git_object: 61fb45a5dd6f48a42c59f58a099555f7d16fa58c
   src/funcs/leaderboardScoresRank.ts:
     id: 3c84662f7526
-    last_write_checksum: sha1:e86f2697368d97ef8394f4702382d2dc6c56eeb0
-    pristine_git_object: 32cb9e7a63d50a1d6b713be7ce7b9ba65eabbcc5
+    last_write_checksum: sha1:146577c14e96f3dc2d97f2ae5a023085c8d76314
+    pristine_git_object: e23465cdcf1eb386594146dbf42d5207ae1fb602
+  src/funcs/leaderboardThresholdsList.ts:
+    id: d2749046fb6c
+    last_write_checksum: sha1:61338b1c11c3e8e8a3083ca4957c8a2b99702010
+    pristine_git_object: f314ae4b57a8579b6d512a203757d44a1663c82c
+  src/funcs/locationList.ts:
+    id: a50773ad0c1c
+    last_write_checksum: sha1:f1fb8840e3a5758d4d94add5747bd10b514c68ed
+    pristine_git_object: 4f4e6f9ee9bb6c0e9f8ca6f898e6c703eca825e9
   src/funcs/tagList.ts:
     id: d1d5ffe525d0
     last_write_checksum: sha1:c1dbad36000833da522866a685a91e03b1c400f9
@@ -1007,8 +1063,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:27620a43a6a82890fc96c01796ac8e94242f236e
-    pristine_git_object: 3b7ac3244f80e766488a75868b63f0403f19a727
+    last_write_checksum: sha1:9fd3c3ba0a7a5e278afa4f9e76ab6798d38608a3
+    pristine_git_object: 2678ab1408d5b4b608bf0c817221c2fbe42de368
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:320ad978da272ff7ef2a1d1efd5d53a81190a936
@@ -1335,8 +1391,8 @@ trackedFiles:
     pristine_git_object: 06d7c6f068a84f499e5d7acdd84168426162f12f
   src/models/components/index.ts:
     id: 0aa842dce54d
-    last_write_checksum: sha1:47e0a24df62f07455caad62fc216bed9a6ec7c05
-    pristine_git_object: 18ce873a1cac3d0be11dde7c9ac9277b9b45bb60
+    last_write_checksum: sha1:49b984d510148a71930cfb24aec71bf33ee2efbd
+    pristine_git_object: ca2fcfdf5f9d6c1f7b17b81644c9d1fff2e16693
   src/models/components/inventorylistapp.ts:
     id: 61f354107eb7
     last_write_checksum: sha1:3d37ceb894e7592a17123230935b791a94cab12c
@@ -1375,8 +1431,8 @@ trackedFiles:
     pristine_git_object: 44c96d7f40f64ad1127941ef75321096c36988f6
   src/models/components/leaderboardaccountslistrequestbody.ts:
     id: 28dfb28e0579
-    last_write_checksum: sha1:6423c0b6a55621b4817e5e8903e770ed9ee00c6d
-    pristine_git_object: 766abf4412a389ac3b78fa7fe9bae663f513e13c
+    last_write_checksum: sha1:7ed9f281a1637755bc01590ece8ccd9441e68a85
+    pristine_git_object: 8d040de79b2b0cbfa151e8f034188dabf6b0d6b7
   src/models/components/leaderboardaccountslistresponsebody.ts:
     id: 96520b9a95a6
     last_write_checksum: sha1:187ac435482c1b45af5acca1e60748953813f54d
@@ -1411,8 +1467,8 @@ trackedFiles:
     pristine_git_object: e9fbd26470848f97902715372a9e161984daff73
   src/models/components/leaderboardgroupslistrequestbody.ts:
     id: e3fbe981de7a
-    last_write_checksum: sha1:c28324b9c1edbaacde31840f276de71ce51e2a20
-    pristine_git_object: 1ab65a0ea950085083a12e068b222e905ed99b45
+    last_write_checksum: sha1:78159fb349988f665ac7deee24656a55e6d38545
+    pristine_git_object: 5a20411a061caaa7d846944ebbfd74c2a7291c4b
   src/models/components/leaderboardgroupslistresponsebody.ts:
     id: 4f53803623ca
     last_write_checksum: sha1:cc9998f3ed14cd6283a0e2cf8c829a5c3efc9c31
@@ -1423,12 +1479,12 @@ trackedFiles:
     pristine_git_object: 62aa3946f75fa48a09a55b2b06dadc04ce8a8766
   src/models/components/leaderboardranksgetrank.ts:
     id: 0962017ecc1d
-    last_write_checksum: sha1:07f769b56ca3da1d1e1f15feb452db9532fd43e3
-    pristine_git_object: 4516a33345b9797a6eeb5ab0261fd454512169e8
+    last_write_checksum: sha1:819ba85a66b7afb5b43925efd288ecc0cb3abd4a
+    pristine_git_object: 929359b3ac08ff863fff397bd0962b3c39a30171
   src/models/components/leaderboardranksgetrequestbody.ts:
     id: a0bc0b5f9bf9
-    last_write_checksum: sha1:ae5f1f6afce9961111aa4f3d3976f30894da618e
-    pristine_git_object: b557167e3cdf5a81905dc0629bb1d6e61d73aac7
+    last_write_checksum: sha1:6611c3be15a0704354591349cd316043f906cb83
+    pristine_git_object: a7b6b24f98333aa0945c1e3c794bb85151577657
   src/models/components/leaderboardranksgetresponsebody.ts:
     id: 2970a264b6e3
     last_write_checksum: sha1:6151dd03524906eac5f8421084a036911889f8a9
@@ -1443,16 +1499,40 @@ trackedFiles:
     pristine_git_object: abaa23487b3b9a401ba93eb27c73145e2ad9cfbe
   src/models/components/leaderboardscoresrankrank.ts:
     id: 2085f3ef22c9
-    last_write_checksum: sha1:fbca6028e8bfc9f2b7366ce9833a0a636359a28d
-    pristine_git_object: 0465958bc306e5f20f4f8da5fd6b94c35d4549c4
+    last_write_checksum: sha1:aef91ecebef0959665c2dc2c0222e92e3992b352
+    pristine_git_object: f423be8855c1d3e1c731e6e2c7ec9ddddad9a103
   src/models/components/leaderboardscoresrankrequestbody.ts:
     id: 8b816f726511
-    last_write_checksum: sha1:ceccb401b2b7083efcf83705448b87c8da1e7b54
-    pristine_git_object: 1486e63e8199e8e61c03a501c6105a661495ddc0
+    last_write_checksum: sha1:674f0e88bc58530def40ff7cda41e34f6899b534
+    pristine_git_object: 7622b34b56f975a6ac3b3bbc2559ee6121491e2f
   src/models/components/leaderboardscoresrankresponsebody.ts:
     id: c2986567dd28
     last_write_checksum: sha1:00add54db5196c159135c3f168d925bfc5d84b4d
     pristine_git_object: 25cd88e41ef5f68f20835ce932cfda6220d700ef
+  src/models/components/leaderboardthresholdslistrequestbody.ts:
+    id: 07cca000aa16
+    last_write_checksum: sha1:090ee06bf8772e28880e00743b5479c59e504147
+    pristine_git_object: d2a0af77c392f1c2abc31eb970dac99c6d143eaf
+  src/models/components/leaderboardthresholdslistresponsebody.ts:
+    id: c1370bf3bfa1
+    last_write_checksum: sha1:4d6eaf843ff7fd3607a90d0d0a9f185f5b9ce9ed
+    pristine_git_object: 710dec9f6a636b99910af32bc0a7c62afe52d40f
+  src/models/components/leaderboardthresholdslistthreshold.ts:
+    id: 02a15b2887a4
+    last_write_checksum: sha1:865948d5af4db0ff773a220cfad2796b069d68f1
+    pristine_git_object: 6fbd0b1a9617905075f88bde53fcb2ec67baa3de
+  src/models/components/locationlistentry.ts:
+    id: 51dfd2e148e8
+    last_write_checksum: sha1:7972e1b52fb73e3b8ce60ba7c8be68fd4124722b
+    pristine_git_object: c728bf5860978a2b9ca35ffb2099a41903d61cff
+  src/models/components/locationlistrequestbody.ts:
+    id: 7363afdfee8e
+    last_write_checksum: sha1:0b305f4176b2ee2d82a608abdb80ccaacfaf6f14
+    pristine_git_object: d5f4ee1658f5f1c671473d8a35797bbc13928f80
+  src/models/components/locationlistresponsebody.ts:
+    id: 3574ddb16ead
+    last_write_checksum: sha1:f8a59d0a3c04f0c8b2ea51b49ad8a38ea480afb9
+    pristine_git_object: d75fbfc5d6285bba863a26a443f81aa7df01aa25
   src/models/components/publicaccount.ts:
     id: 3ea7227a57a0
     last_write_checksum: sha1:b6efa17830039479ca90aaa14fd4525459797497
@@ -1635,8 +1715,8 @@ trackedFiles:
     pristine_git_object: cdb0f7736bd02bf7315705d3531b10ef9ec5a840
   src/models/operations/index.ts:
     id: 0d9ffaf774d2
-    last_write_checksum: sha1:f4397060981b8a510a9d34aed3f0e7f201fc98c6
-    pristine_git_object: fd0be53e2540c237607863460ec788a35c28630e
+    last_write_checksum: sha1:39754c235c1eb4b75c4eea2004e6cc6f38844098
+    pristine_git_object: 3e848ac21482ebe8f233c456f7ce3fe033d00d8e
   src/models/operations/inventorylist.ts:
     id: 1702ef0561c4
     last_write_checksum: sha1:f345ef066168eada1dbb2a8da33630771e84509b
@@ -1665,6 +1745,14 @@ trackedFiles:
     id: 8d3dae7e983a
     last_write_checksum: sha1:544423195e670de464781daebc7982db97e9e459
     pristine_git_object: ada9eb96373904af37bc5b78312699b7d282bd34
+  src/models/operations/leaderboardthresholdslist.ts:
+    id: 3fd0fc01570b
+    last_write_checksum: sha1:807040f27714ed29e8efcde8f92e93b3c1148fe0
+    pristine_git_object: 6db60ca14c7a1bec5fc3cc6891c0637e1a3adcf2
+  src/models/operations/locationlist.ts:
+    id: 48c8eb1ade13
+    last_write_checksum: sha1:25962191601f4dadac98938b9a657321596df432
+    pristine_git_object: a13b8f6b47faf71d703f79f1fee0aa403fa67eba
   src/models/operations/taglist.ts:
     id: 7c5f51c091c5
     last_write_checksum: sha1:957d9cc4e34f800f6b9b9f2b5646fa0741361ab6
@@ -1687,12 +1775,12 @@ trackedFiles:
     pristine_git_object: 49b383a879960870d531b7b061961928f9426ac5
   src/sdk/accounts.lazy.ts:
     id: 04cfbd00fb95
-    last_write_checksum: sha1:4be8ad4796dd2378d6140c6002af02c45761bd3b
-    pristine_git_object: 1f320ef0ca007052790b8acfe16f6eb673914974
+    last_write_checksum: sha1:dd245c92ddd768efdc202f0748d9bff3863fe74a
+    pristine_git_object: 9889c2355b653b16516d7ffa567080c3046119b8
   src/sdk/accounts.ts:
     id: a4031260e046
-    last_write_checksum: sha1:e1a9afe82e73633532940eb749364c0996d46075
-    pristine_git_object: 58ac136233891a49c36e3ba3df473c551f616c50
+    last_write_checksum: sha1:8d8985e7a45f1acc4ef7c6e97684a320ff08e515
+    pristine_git_object: 6503fca011c6448db212464a0c18583fd07ca9e2
   src/sdk/app.lazy.ts:
     id: 55842b2ef3de
     last_write_checksum: sha1:0c8eef1dd9f9642da6f5c2dcc8cd6b645ecda226
@@ -1751,12 +1839,12 @@ trackedFiles:
     pristine_git_object: 4c12abac749cfef1b2ff208d32e7c473fcd9bee5
   src/sdk/groups.lazy.ts:
     id: b02611391744
-    last_write_checksum: sha1:15535fd9f4c6f0e4973edcff08a75a3966ad21c8
-    pristine_git_object: 69ea56e9fabeb28477e2170adf4439655a5dbbb1
+    last_write_checksum: sha1:dc350f18b72e6b225a5beb204da0488fbf66e820
+    pristine_git_object: 49ff5fab6316904e5c293370377aa61a668b1991
   src/sdk/groups.ts:
     id: aa66f48bbddf
-    last_write_checksum: sha1:4fce3feb94a6af4718fe721e0de56ca1ab00fc17
-    pristine_git_object: 42c2dfee08120d39fa94d7a453b0df22f1cbad56
+    last_write_checksum: sha1:73bbcf57eaaebf8f3e0598a8702ab5cc8000ff1c
+    pristine_git_object: a09ad2ed7c08689415d71477a34468bdbd3d2644
   src/sdk/index.ts:
     id: a857902a703f
     last_write_checksum: sha1:ed6d64f2a6135349aa8498b8d8cff9ba85c7fb8f
@@ -1779,12 +1867,12 @@ trackedFiles:
     pristine_git_object: 55e5e1aefbf7e6eefde60693343a80dfcd9377cc
   src/sdk/leaderboard.lazy.ts:
     id: 4cab94c1bc30
-    last_write_checksum: sha1:0b0eaec432e49f13a43de26b15d16d477cfd3530
-    pristine_git_object: 83347166821814a7bf438d3bc4fba6f6882aa268
+    last_write_checksum: sha1:e2134ac146e62af75d27b94c8cee1e1a36e8bb3e
+    pristine_git_object: bb536cc42249fa0a15c0ca1aa226dc3b1f2575fc
   src/sdk/leaderboard.ts:
     id: 8c564633ffe7
-    last_write_checksum: sha1:13908505f56b0b0401ba9b49591d2a5579c01761
-    pristine_git_object: 5886b95ba7ebed63c5908bb175dd0759f8a9a369
+    last_write_checksum: sha1:7433d41e47566c5dc57306086a2e42d5c9869f45
+    pristine_git_object: 0d5f59e943dae6a5dc86e87aecb638cf9ecf6501
   src/sdk/leaderboardhistory.lazy.ts:
     id: 791fc6f1036f
     last_write_checksum: sha1:3269dbbaff462373c3be9048e4e2600c0fcffa89
@@ -1793,6 +1881,14 @@ trackedFiles:
     id: 7fff53a8834b
     last_write_checksum: sha1:fbb6e601d0f090908aa50f0008454cc60bd95a6f
     pristine_git_object: 3e45f8aa61a0b19a2e778e8134d0ad132ddbcb8d
+  src/sdk/location.lazy.ts:
+    id: b2d44eaaba2b
+    last_write_checksum: sha1:b428e70d8bac85b07a8f615b1c299f95c4f658f1
+    pristine_git_object: 6e00c5695182b03ce1da0568a608979b953d33cd
+  src/sdk/location.ts:
+    id: aacb16761234
+    last_write_checksum: sha1:805f03fb8b0b624efda4d82c43894181303450ae
+    pristine_git_object: 3b0f943a901b03db68bd622742ff2b82b66372d8
   src/sdk/me.lazy.ts:
     id: 88d2111910ca
     last_write_checksum: sha1:ffec1180d48428047e36845d80d4029d5c09ebd1
@@ -1803,28 +1899,28 @@ trackedFiles:
     pristine_git_object: 9f3bc27ec9bb6892cff8dfc870c75b2423feecb6
   src/sdk/ranks.lazy.ts:
     id: 160effed8a07
-    last_write_checksum: sha1:231a215e0b1bc1eae66252d34544060721e26857
-    pristine_git_object: 84e18c2c21d8a6df9decabb0c0d3dab69cace916
+    last_write_checksum: sha1:adbef9bad93761542424b07520d2b83ae0facd85
+    pristine_git_object: 6c2278e4abc69a2146341f82ffbe4fd51ec8b524
   src/sdk/ranks.ts:
     id: 4d78f0f48a7e
-    last_write_checksum: sha1:e3c9d95c12ebb15b9f7498d2036c7dcaac96343a
-    pristine_git_object: babc56ca019617bef85c02d05ab14f3e830239e7
+    last_write_checksum: sha1:f28b17ba52b56a47390200931a9c8fea43034a63
+    pristine_git_object: 983d46ac616f827854dd2f1fe696be3f104efd58
   src/sdk/scores.lazy.ts:
     id: 1f8f5824fbab
-    last_write_checksum: sha1:327efe91872c7a2a9db79b6758f57b1667f26a76
-    pristine_git_object: f0c5db9e5e2cc2294dbca000675cc5ee66dd51e8
+    last_write_checksum: sha1:084e5ab909870515b1bef62c6b0756f7045f7f85
+    pristine_git_object: 3ef292c648440f3cc51735cf637b62fa69096242
   src/sdk/scores.ts:
     id: f880867f0f31
-    last_write_checksum: sha1:8660de6c24dc8815006e17e0ea6cb652a4cbe604
-    pristine_git_object: ac844b20f9286b98a8c5c74b0279595072d7273c
+    last_write_checksum: sha1:6cebcf4bb37654f780cf641fffa213e57cb27ded
+    pristine_git_object: 5cad7b6cbb4598862219bdebe303eb71f936979c
   src/sdk/sdk.lazy.ts:
     id: 233f4c752326
-    last_write_checksum: sha1:616bc5919e4395a861c503f1f484eb7cf9983eec
-    pristine_git_object: 45d67ed18d09bf50642daf2b80d41404fe5af6c8
+    last_write_checksum: sha1:bd1d5d32a1868fdb514b6b25756ecb38b5cd0969
+    pristine_git_object: e6d0c2dc4f145cf53724c7901a95e94348bcf261
   src/sdk/sdk.ts:
     id: 784571af2f69
-    last_write_checksum: sha1:c2de52daaa72f810076e847fa8cea11ef6b2e4c4
-    pristine_git_object: df04c41ea2e671a4568d84fffb30209aeb5631e7
+    last_write_checksum: sha1:03df912646402502145af12b4c67b469fe606c31
+    pristine_git_object: 1bca2d8446037a4595f5196857f3dc3903466ed5
   src/sdk/tag.lazy.ts:
     id: b7f328938bbf
     last_write_checksum: sha1:44c14fe122ed4dd2bb92d242f6c5417ae41a9b52
@@ -1833,6 +1929,14 @@ trackedFiles:
     id: 9511d3f18b69
     last_write_checksum: sha1:538915e003afdb47bc853a5885d41deb67149f23
     pristine_git_object: dc0e390fb6a1320c7928574f46ea64e3d6cf301a
+  src/sdk/thresholds.lazy.ts:
+    id: 73eaeffe9813
+    last_write_checksum: sha1:41bc53ff45e23aedccf0f60dfdbbf4df4fee7a6e
+    pristine_git_object: 09ff7823937cb8b81fffcc0324e4a6efddc67747
+  src/sdk/thresholds.ts:
+    id: 963d67cfeb1f
+    last_write_checksum: sha1:17e05b0e2b177a3b34a32c7095ade0f7d6101f1a
+    pristine_git_object: 9e5f625a30ec660be701893142f827ad23e852c8
   src/sdk/website.lazy.ts:
     id: 96a670c90632
     last_write_checksum: sha1:e3ff148e184d66e6209b0447a0c379ff88b00c6e
@@ -3940,7 +4044,7 @@ examples:
   leaderboard.accounts.list:
     speakeasy-default-leaderboard-accounts-list:
       requestBody:
-        application/json: {"appId": 730, "country": "DE", "cursor": "eGJfMTAwfDEwMHwxYjJjM2Q0ZQ", "fromRank": 1, "isFoil": false, "leaderboard": "xp", "limit": 100, "steamBadgeId": 13}
+        application/json: {"appId": 730, "city": "Munich", "country": "DE", "cursor": "eGJfMTAwfDEwMHwxYjJjM2Q0ZQ", "fromRank": 1, "isFoil": false, "leaderboard": "xp", "limit": 100, "region": "Europe", "state": "02", "steamBadgeId": 13}
       responses:
         "200":
           application/json: {"$schema": "https://api.steamsets.com/schemas/LeaderboardAccountsListResponseBody.json", "entries": [{"account": {"accountId": 882338006, "avatar": "f1a1d2c3d0c9d1e1f2f3f4f5f6f7f8f9", "badges": {"foil": 106733, "normal": 671757, "total": 709861}, "bans": {"economy": "none", "game": 951495, "total": 319896, "vac": 438100}, "country": "DE", "level": 486527, "look": {"animatedAvatar": "<value>", "avatarFrame": "<value>", "background": "<value>", "miniBackground": "<value>", "nameEffect": "rainbow", "themeColor": "#FF5733"}, "name": "steamsets", "roles": [{"extras": null, "rating": 889367, "role": "donator"}], "stats": {"apps": 170252, "awardsGiven": 920454, "awardsReceived": 905674, "donatedCents": 875049, "friends": 657989, "playtime": 368526, "pointsGiven": 673674, "pointsReceived": 188889, "steamSetsScore": 645878}, "steamId64": "76561198842603734", "supporter": {"isActive": false, "months": 447239, "streak": 235504}, "vanity": {"steam": "<value>", "steamSets": "<value>"}, "xp": 638844}, "badge": {"completedAt": "2024-07-05T08:05:06.028Z", "level": 5, "xp": 500}, "rank": 1, "score": 4210}], "nextCursor": "<value>", "rankedOutOf": 821432}
@@ -3973,10 +4077,10 @@ examples:
   leaderboard.ranks.get:
     speakeasy-default-leaderboard-ranks-get:
       requestBody:
-        application/json: {"accounts": ["76561198842603734", "gabelogannewell"], "appId": 730, "country": "DE", "isFoil": false, "leaderboard": "xp", "steamBadgeId": 13}
+        application/json: {"accounts": ["76561198842603734", "gabelogannewell"], "appId": 730, "city": "Munich", "country": "DE", "isFoil": false, "leaderboard": "xp", "neighbours": 3, "region": "Europe", "state": "02", "steamBadgeId": 13}
       responses:
         "200":
-          application/json: {"$schema": "https://api.steamsets.com/schemas/LeaderboardRanksGetResponseBody.json", "missing": [], "rankedOutOf": 380607, "ranks": [{"above": {}, "account": {"accountId": 882338006, "avatar": "f1a1d2c3d0c9d1e1f2f3f4f5f6f7f8f9", "badges": {"foil": 320284, "normal": 554395, "total": 794528}, "bans": {"economy": "none", "game": 110932, "total": 122146, "vac": 9971}, "country": "DE", "level": 966010, "look": {"animatedAvatar": "<value>", "avatarFrame": "<value>", "background": "<value>", "miniBackground": "<value>", "nameEffect": "rainbow", "themeColor": "#FF5733"}, "name": "steamsets", "roles": [], "stats": {"apps": 41762, "awardsGiven": 409362, "awardsReceived": 7294, "donatedCents": 457936, "friends": 431019, "playtime": 724015, "pointsGiven": 371976, "pointsReceived": 683718, "steamSetsScore": 992318}, "steamId64": "76561198842603734", "supporter": null, "vanity": {"steam": "<value>", "steamSets": "<value>"}, "xp": 682321}, "badge": {"completedAt": "2024-02-22T23:15:20.594Z", "level": 5, "xp": 500}, "below": {}, "input": "<value>", "rank": 1532, "score": 812345}]}
+          application/json: {"$schema": "https://api.steamsets.com/schemas/LeaderboardRanksGetResponseBody.json", "missing": [], "rankedOutOf": 380607, "ranks": [{"above": {}, "account": {"accountId": 882338006, "avatar": "f1a1d2c3d0c9d1e1f2f3f4f5f6f7f8f9", "badges": {"foil": 320284, "normal": 554395, "total": 794528}, "bans": {"economy": "none", "game": 110932, "total": 122146, "vac": 9971}, "country": "DE", "level": 966010, "look": {"animatedAvatar": "<value>", "avatarFrame": "<value>", "background": "<value>", "miniBackground": "<value>", "nameEffect": "rainbow", "themeColor": "#FF5733"}, "name": "steamsets", "roles": [], "stats": {"apps": 41762, "awardsGiven": 409362, "awardsReceived": 7294, "donatedCents": 457936, "friends": 431019, "playtime": 724015, "pointsGiven": 371976, "pointsReceived": 683718, "steamSetsScore": 992318}, "steamId64": "76561198842603734", "supporter": null, "vanity": {"steam": "<value>", "steamSets": "<value>"}, "xp": 682321}, "badge": {"completedAt": "2024-02-22T23:15:20.594Z", "level": 5, "xp": 500}, "below": {}, "input": "<value>", "rank": 1532, "rowsAbove": [], "rowsBelow": [], "score": 812345}]}
         "400":
           application/problem+json: {"$schema": "https://api.steamsets.com/schemas/ErrorModel.json", "detail": "Property foo is required but is missing.", "instance": "https://example.com/error-log/abc123", "status": 400, "title": "Bad Request", "type": "https://example.com/errors/example"}
         "500":
@@ -3984,7 +4088,7 @@ examples:
   leaderboard.scores.rank:
     speakeasy-default-leaderboard-scores-rank:
       requestBody:
-        application/json: {"appId": 730, "country": "DE", "isFoil": false, "leaderboard": "xp", "scores": [1000000, 2500000], "steamBadgeId": 13}
+        application/json: {"appId": 730, "city": "Munich", "country": "DE", "isFoil": false, "leaderboard": "xp", "neighbours": 3, "region": "Europe", "scores": [1000000, 2500000], "state": "02", "steamBadgeId": 13}
       responses:
         "200":
           application/json: {"$schema": "https://api.steamsets.com/schemas/LeaderboardScoresRankResponseBody.json", "rankedOutOf": 937381, "ranks": []}
@@ -4014,152 +4118,31 @@ examples:
           application/problem+json: {"$schema": "https://api.steamsets.com/schemas/ErrorModel.json", "detail": "Property foo is required but is missing.", "instance": "https://example.com/error-log/abc123", "status": 400, "title": "Bad Request", "type": "https://example.com/errors/example"}
         "500":
           application/problem+json: {"$schema": "https://api.steamsets.com/schemas/ErrorModel.json", "detail": "Property foo is required but is missing.", "instance": "https://example.com/error-log/abc123", "status": 400, "title": "Bad Request", "type": "https://example.com/errors/example"}
+  leaderboard.thresholds.list:
+    speakeasy-default-leaderboard-thresholds-list:
+      requestBody:
+        application/json: {"cursor": "eHB8MTAwMA", "leaderboard": "xp", "limit": 10000}
+      responses:
+        "200":
+          application/json: {"$schema": "https://api.steamsets.com/schemas/LeaderboardThresholdsListResponseBody.json", "nextCursor": "<value>", "thresholds": [{"level": 1000, "rank": 15000}]}
+        "400":
+          application/problem+json: {"$schema": "https://api.steamsets.com/schemas/ErrorModel.json", "detail": "Property foo is required but is missing.", "instance": "https://example.com/error-log/abc123", "status": 400, "title": "Bad Request", "type": "https://example.com/errors/example"}
+        "500":
+          application/problem+json: {"$schema": "https://api.steamsets.com/schemas/ErrorModel.json", "detail": "Property foo is required but is missing.", "instance": "https://example.com/error-log/abc123", "status": 400, "title": "Bad Request", "type": "https://example.com/errors/example"}
+  location.list:
+    speakeasy-default-location-list:
+      requestBody:
+        application/json: {"country": "DE", "cursor": "city:Munich", "limit": 1000, "state": "02"}
+      responses:
+        "200":
+          application/json: {"$schema": "https://api.steamsets.com/schemas/LocationListResponseBody.json", "locations": [], "nextCursor": "<value>"}
+        "400":
+          application/problem+json: {"$schema": "https://api.steamsets.com/schemas/ErrorModel.json", "detail": "Property foo is required but is missing.", "instance": "https://example.com/error-log/abc123", "status": 400, "title": "Bad Request", "type": "https://example.com/errors/example"}
+        "500":
+          application/problem+json: {"$schema": "https://api.steamsets.com/schemas/ErrorModel.json", "detail": "Property foo is required but is missing.", "instance": "https://example.com/error-log/abc123", "status": 400, "title": "Bad Request", "type": "https://example.com/errors/example"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: |
-  ## Typescript SDK Changes:
-  * `steamsets.account.get()`: **Added**
-  * `steamsets.account.leaderboardHistory.list()`: **Added**
-  * `steamsets.account.me.listAppIds()`: **Added**
-  * `steamsets.account.me.listBadges()`: **Added**
-  * `steamsets.account.me.listInventorySets()`: **Added**
-  * `steamsets.account.me.refreshInventory()`: **Added**
-  * `steamsets.app.get()`: **Added**
-  * `steamsets.app.list()`: **Added**
-  * `steamsets.app.badgesFile.get()`: **Added**
-  * `steamsets.app.badgesSlimFile.get()`: **Added**
-  * `steamsets.badge.list()`: **Added**
-  * `steamsets.bot.push()`: **Added**
-  * `steamsets.group.get()`: **Added**
-  * `steamsets.inventory.list()`: **Added**
-  * `steamsets.item.get()`: **Added**
-  * `steamsets.leaderboard.accounts.list()`: **Added**
-  * `steamsets.leaderboard.changes.list()`: **Added**
-  * `steamsets.leaderboard.groups.list()`: **Added**
-  * `steamsets.leaderboard.ranks.get()`: **Added**
-  * `steamsets.leaderboard.scores.rank()`: **Added**
-  * `steamsets.tag.list()`: **Added**
-  * `steamsets.website.push()`: **Added**
-  * `steamsets.account.addPushSubscription()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.archiveNotifications()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.bookmarkBadge()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.compareBadges()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.createConnection()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.createDeveloperApp()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.deleteConnection()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.deleteDeveloperApp()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.deleteNotifications()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.deleteSession()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.findFriendPath()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.getBadgeHeatmap()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.getBadgeStats()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.getDataPoints()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.getInfo()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.getNotificationSettings()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.getSession()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.getSettings()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.getTrending()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.getViewStats()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.listApps()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.listBadgeBookmarks()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.listBadges()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.listCardWatches()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.listCraftedLevels()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.listFriends()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.listInventorySets()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.listLeaderboardHistory()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.listNotifications()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.listOwnedBadges()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.listOwnedGroups()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.login()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.logout()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.markNotificationsRead()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.optOut()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.queueInventoryRefresh()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.queueUpdate()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.reconnectConnection()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.refreshInventory()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.refreshSession()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.removePushSubscription()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.sendEmailVerification()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.sendTestPush()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.setWishlistWatch()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.subscribe()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.subscribeEmail()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.updateConnection()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.updateDeveloperApp()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.updateNotificationSettings()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.updateProgress()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.updateRole()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.updateSettings()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.updateVanity()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.verifyConnection()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.verifyEmail()`: **Removed** (Breaking ⚠️)
-  * `steamsets.account.watchCard()`: **Removed** (Breaking ⚠️)
-  * `steamsets.activity.listAccountFeed()`: **Removed** (Breaking ⚠️)
-  * `steamsets.activity.listGlobalFeed()`: **Removed** (Breaking ⚠️)
-  * `steamsets.activity.streamGlobalFeed()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.addSteamApiKey()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.banPlayer()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.deleteSteamApiKey()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.exportSteamApiKeys()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.findSteamApiKey()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.getAccount()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.getPlayerBanStatus()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.listHiddenAccounts()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.listSteamApiKeys()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.listUsers()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.restrictAccount()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.revealSteamApiKey()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.testSteamApiKey()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.unbanPlayer()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.updateAccount()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.updateCosmetics()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.updateResources()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.updateRoleOverride()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.updateRoles()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.maintenance.create()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.maintenance.delete()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.maintenance.list()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.maintenance.update()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.submissions.list()`: **Removed** (Breaking ⚠️)
-  * `steamsets.admin.submissions.update()`: **Removed** (Breaking ⚠️)
-  * `steamsets.analytics.trackEvent()`: **Removed** (Breaking ⚠️)
-  * `steamsets.apps.listBadges()`: **Removed** (Breaking ⚠️)
-  * `steamsets.apps.listOwners()`: **Removed** (Breaking ⚠️)
-  * `steamsets.app.queueUpdate()`: **Removed** (Breaking ⚠️)
-  * `steamsets.badges.claimTagReviews()`: **Removed** (Breaking ⚠️)
-  * `steamsets.badges.getTags()`: **Removed** (Breaking ⚠️)
-  * `steamsets.badges.listCrafters()`: **Removed** (Breaking ⚠️)
-  * `steamsets.badges.listTags()`: **Removed** (Breaking ⚠️)
-  * `steamsets.badges.reviseTagReview()`: **Removed** (Breaking ⚠️)
-  * `steamsets.badges.setTags()`: **Removed** (Breaking ⚠️)
-  * `steamsets.badges.submitTagReview()`: **Removed** (Breaking ⚠️)
-  * `steamsets.badge.streamPricing()`: **Removed** (Breaking ⚠️)
-  * `steamsets.donate.getGoal()`: **Removed** (Breaking ⚠️)
-  * `steamsets.exchange.cardPrices()`: **Removed** (Breaking ⚠️)
-  * `steamsets.exchange.classifyInventory()`: **Removed** (Breaking ⚠️)
-  * `steamsets.group.queueUpdate()`: **Removed** (Breaking ⚠️)
-  * `steamsets.item.findOwners()`: **Removed** (Breaking ⚠️)
-  * `steamsets.kv.delete()`: **Removed** (Breaking ⚠️)
-  * `steamsets.kv.list()`: **Removed** (Breaking ⚠️)
-  * `steamsets.kv.set()`: **Removed** (Breaking ⚠️)
-  * `steamsets.leaderboard.getAccount()`: **Removed** (Breaking ⚠️)
-  * `steamsets.leaderboard.getBucketLeaders()`: **Removed** (Breaking ⚠️)
-  * `steamsets.leaderboard.getChanges()`: **Removed** (Breaking ⚠️)
-  * `steamsets.leaderboard.getGroup()`: **Removed** (Breaking ⚠️)
-  * `steamsets.leaderboard.getLowestRanks()`: **Removed** (Breaking ⚠️)
-  * `steamsets.leaderboard.previewAccountRank()`: **Removed** (Breaking ⚠️)
-  * `steamsets.leaderboards.list()`: **Removed** (Breaking ⚠️)
-  * `steamsets.maintenance.list()`: **Removed** (Breaking ⚠️)
-  * `steamsets.packs.open()`: **Removed** (Breaking ⚠️)
-  * `steamsets.search.getTrending()`: **Removed** (Breaking ⚠️)
-  * `steamsets.site.subscribe()`: **Removed** (Breaking ⚠️)
-  * `steamsets.staff.list()`: **Removed** (Breaking ⚠️)
-  * `steamsets.stats.get()`: **Removed** (Breaking ⚠️)
-  * `steamsets.stats.subscribe()`: **Removed** (Breaking ⚠️)
-  * `steamsets.submissions.create()`: **Removed** (Breaking ⚠️)
-  * `steamsets.submissions.listMine()`: **Removed** (Breaking ⚠️)
+releaseNotes: "## Typescript SDK Changes:\n* `steamsets.leaderboard.thresholds.list()`: **Added**\n* `steamsets.location.list()`: **Added**\n* `steamsets.leaderboard.accounts.list()`:  `request` **Changed**\n* `steamsets.leaderboard.ranks.get()`: \n  *  `request` **Changed**\n  *  `response.ranks[]` **Changed**\n* `steamsets.leaderboard.scores.rank()`: \n  *  `request` **Changed**\n  *  `response.ranks[]` **Changed**\n"
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json

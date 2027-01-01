@@ -8,6 +8,7 @@ import { Changes } from "./changes.js";
 import { Groups } from "./groups.js";
 import { Ranks } from "./ranks.js";
 import { Scores } from "./scores.js";
+import { Thresholds } from "./thresholds.js";
 
 export class Leaderboard extends ClientSDK {
   private _accounts?: Accounts;
@@ -33,5 +34,10 @@ export class Leaderboard extends ClientSDK {
   private _scores?: Scores;
   get scores(): Scores {
     return (this._scores ??= new Scores(this._options));
+  }
+
+  private _thresholds?: Thresholds;
+  get thresholds(): Thresholds {
+    return (this._thresholds ??= new Thresholds(this._options));
   }
 }

@@ -7,7 +7,7 @@ import { LeaderboardGroupsListGroup } from "@steamsets/client-ts/models/componen
 
 let value: LeaderboardGroupsListGroup = {
   avatar: "https://picsum.photos/seed/4cagQt5Q/3971/873",
-  foundedAt: new Date("2024-06-28T01:38:00.305Z"),
+  foundedAt: new Date("2025-06-28T21:42:43.991Z"),
   groupId: 42932846,
   memberCount: 120000,
   name: "SteamSets",

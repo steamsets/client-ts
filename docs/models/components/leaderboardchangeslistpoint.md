@@ -7,7 +7,7 @@ import { LeaderboardChangesListPoint } from "@steamsets/client-ts/models/compone
 
 let value: LeaderboardChangesListPoint = {
   rank: 947760,
-  recordedAt: new Date("2026-09-18T08:13:57.107Z"),
+  recordedAt: new Date("2027-09-18T10:31:27.438Z"),
   score: 61937,
 };
 ```

@@ -11,7 +11,7 @@ export type LeaderboardGroupsListRequestBody = {
    */
   cursor?: string | undefined;
   /**
-   * Start the page at this rank instead of rank 1. Ranks past 1 need the jump-to-rank perk on the key owner's account.
+   * Start the page at this rank instead of rank 1. A page start (1, 11, 21, ...) is free; any other rank needs the jump-to-rank perk on the key owner's account.
    */
   fromRank?: number | undefined;
   /**

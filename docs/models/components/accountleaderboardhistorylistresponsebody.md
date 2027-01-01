@@ -67,7 +67,7 @@ let value: AccountLeaderboardHistoryListResponseBody = {
   points: [
     {
       rank: 1532,
-      recordedAt: new Date("2026-05-20T18:05:47.949Z"),
+      recordedAt: new Date("2027-05-20T23:01:44.566Z"),
       score: 812345,
     },
   ],

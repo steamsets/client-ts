@@ -25,6 +25,7 @@ export const LeaderboardScoresRankRequestBodyLeaderboard = {
   VacBans: "vacBans",
   GameBans: "gameBans",
   SteamSets: "steamSets",
+  Donations: "donations",
   AppPlaytime: "appPlaytime",
   BadgeHighestLevel: "badgeHighestLevel",
   BadgeCompletionTime: "badgeCompletionTime",
@@ -42,6 +43,10 @@ export type LeaderboardScoresRankRequestBody = {
    */
   appId?: number | undefined;
   /**
+   * A city of the state, by name, for the leaderboard of that city. It needs country and state. location.list lists the cities of a state.
+   */
+  city?: string | undefined;
+  /**
    * An ISO 3166-1 alpha-2 country code, for the leaderboard of that country. Leave it out for the global leaderboard.
    */
   country?: string | undefined;
@@ -54,9 +59,21 @@ export type LeaderboardScoresRankRequestBody = {
    */
   leaderboard: LeaderboardScoresRankRequestBodyLeaderboard;
   /**
+   * Rows above and below each rank to return in rowsAbove and rowsBelow.
+   */
+  neighbours?: number | undefined;
+  /**
+   * A region, such as Europe, for the leaderboard of that region. It names the whole region, so leave out country, state and city. location.list lists the regions.
+   */
+  region?: string | undefined;
+  /**
    * Scores to rank, in the unit of the leaderboard: XP on xp, minutes on playtime.
    */
   scores: Array<number>;
+  /**
+   * Steam's code of a state of the country, such as 02 for Bayern in DE, for the leaderboard of that state. It needs country. location.list lists the states of a country.
+   */
+  state?: string | undefined;
   /**
    * On a badge leaderboard of app 753, Steam's id of the badge, such as 13 for Years of Service. Only app 753 takes it, and it needs it.
    */
@@ -73,10 +90,14 @@ export const LeaderboardScoresRankRequestBodyLeaderboard$outboundSchema:
 /** @internal */
 export type LeaderboardScoresRankRequestBody$Outbound = {
   appId?: number | undefined;
+  city?: string | undefined;
   country?: string | undefined;
   isFoil?: boolean | undefined;
   leaderboard: string;
+  neighbours: number;
+  region?: string | undefined;
   scores: Array<number>;
+  state?: string | undefined;
   steamBadgeId?: number | undefined;
 };
 
@@ -87,10 +108,14 @@ export const LeaderboardScoresRankRequestBody$outboundSchema: z.ZodMiniType<
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
     appId: z.optional(z.int()),
+    city: z.optional(z.string()),
     country: z.optional(z.string()),
     isFoil: z.optional(z.boolean()),
     leaderboard: LeaderboardScoresRankRequestBodyLeaderboard$outboundSchema,
+    neighbours: z._default(z.int(), 1),
+    region: z.optional(z.string()),
     scores: z.array(z.int()),
+    state: z.optional(z.string()),
     steamBadgeId: z.optional(z.int()),
   })
 );

@@ -135,7 +135,7 @@ let value: InventoryListResponseBody = {
     },
     xp: 166560,
   },
-  inventoryUpdatedAt: new Date("2024-11-01T22:06:31.932Z"),
+  inventoryUpdatedAt: new Date("2025-11-02T15:24:35.516Z"),
   isRefreshing: false,
   items: [],
   nextCursor: null,

@@ -11,6 +11,7 @@ import { Group } from "./group.lazy.js";
 import { Inventory } from "./inventory.lazy.js";
 import { Item } from "./item.lazy.js";
 import { Leaderboard } from "./leaderboard.lazy.js";
+import { Location } from "./location.lazy.js";
 import { Tag } from "./tag.lazy.js";
 import { Website } from "./website.lazy.js";
 
@@ -53,6 +54,11 @@ export class SteamSets extends ClientSDK {
   private _leaderboard?: Leaderboard;
   get leaderboard(): Leaderboard {
     return (this._leaderboard ??= new Leaderboard(this._options));
+  }
+
+  private _location?: Location;
+  get location(): Location {
+    return (this._location ??= new Location(this._options));
   }
 
   private _tag?: Tag;

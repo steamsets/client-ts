@@ -36,11 +36,11 @@ import { Result } from "../types/fp.js";
  *
  * ## Request
  *
- * `fromRank` starts the page at a rank. Leave it out to start at rank 1.
+ * `fromRank` starts the page at a rank. Leave it out to start at rank 1. A page start, such as 1, 11 or 4,991, works with any key.
  *
  * ## Depth
  *
- * A key reads as deep as its owner reads on steamsets.com. Without supporter perks, that is rank 5,000. Supporter perks read deeper and allow `fromRank` past 1.
+ * A key reads as deep as its owner reads on steamsets.com. Without supporter perks, that is rank 5,000. Supporter perks read deeper and allow a `fromRank` that is not a page start, such as 1,234. A page past the key's depth has no groups but still gives `rankedOutOf`.
  *
  * ## Hidden owners
  *

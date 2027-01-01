@@ -25,6 +25,7 @@ export const LeaderboardRanksGetRequestBodyLeaderboard = {
   VacBans: "vacBans",
   GameBans: "gameBans",
   SteamSets: "steamSets",
+  Donations: "donations",
   AppPlaytime: "appPlaytime",
   BadgeHighestLevel: "badgeHighestLevel",
   BadgeCompletionTime: "badgeCompletionTime",
@@ -38,13 +39,17 @@ export type LeaderboardRanksGetRequestBodyLeaderboard = OpenEnum<
 
 export type LeaderboardRanksGetRequestBody = {
   /**
-   * Each entry is an account id, a SteamID64, a SteamSets or Steam vanity, or a steamcommunity.com profile URL, as in account.get.
+   * Each entry is an account id, a SteamID64, a SteamSets or Steam vanity, or a steamcommunity.com profile URL, as in account.get. Leave it out for the caller's own account: the signed-in account, or the account that owns the API key.
    */
-  accounts: Array<string>;
+  accounts?: Array<string> | undefined;
   /**
    * The Steam app of an appPlaytime leaderboard, or the app whose badge a badge leaderboard ranks. Steam's own badges, such as Years of Service, belong to app 753.
    */
   appId?: number | undefined;
+  /**
+   * A city of the state, by name, for the leaderboard of that city. It needs country and state. location.list lists the cities of a state.
+   */
+  city?: string | undefined;
   /**
    * An ISO 3166-1 alpha-2 country code, for the leaderboard of that country. Leave it out for the global leaderboard.
    */
@@ -57,6 +62,18 @@ export type LeaderboardRanksGetRequestBody = {
    * The leaderboard. appPlaytime, badgeHighestLevel and badgeCompletionTime need appId.
    */
   leaderboard: LeaderboardRanksGetRequestBodyLeaderboard;
+  /**
+   * Rows above and below each rank to return in rowsAbove and rowsBelow.
+   */
+  neighbours?: number | undefined;
+  /**
+   * A region, such as Europe, for the leaderboard of that region. It names the whole region, so leave out country, state and city. location.list lists the regions.
+   */
+  region?: string | undefined;
+  /**
+   * Steam's code of a state of the country, such as 02 for Bayern in DE, for the leaderboard of that state. It needs country. location.list lists the states of a country.
+   */
+  state?: string | undefined;
   /**
    * On a badge leaderboard of app 753, Steam's id of the badge, such as 13 for Years of Service. Only app 753 takes it, and it needs it.
    */
@@ -72,11 +89,15 @@ export const LeaderboardRanksGetRequestBodyLeaderboard$outboundSchema:
 
 /** @internal */
 export type LeaderboardRanksGetRequestBody$Outbound = {
-  accounts: Array<string>;
+  accounts?: Array<string> | undefined;
   appId?: number | undefined;
+  city?: string | undefined;
   country?: string | undefined;
   isFoil?: boolean | undefined;
   leaderboard: string;
+  neighbours: number;
+  region?: string | undefined;
+  state?: string | undefined;
   steamBadgeId?: number | undefined;
 };
 
@@ -86,11 +107,15 @@ export const LeaderboardRanksGetRequestBody$outboundSchema: z.ZodMiniType<
   LeaderboardRanksGetRequestBody
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
-    accounts: z.array(z.string()),
+    accounts: z.optional(z.array(z.string())),
     appId: z.optional(z.int()),
+    city: z.optional(z.string()),
     country: z.optional(z.string()),
     isFoil: z.optional(z.boolean()),
     leaderboard: LeaderboardRanksGetRequestBodyLeaderboard$outboundSchema,
+    neighbours: z._default(z.int(), 1),
+    region: z.optional(z.string()),
+    state: z.optional(z.string()),
     steamBadgeId: z.optional(z.int()),
   })
 );

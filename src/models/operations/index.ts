@@ -22,5 +22,7 @@ export * from "./leaderboardchangeslist.js";
 export * from "./leaderboardgroupslist.js";
 export * from "./leaderboardranksget.js";
 export * from "./leaderboardscoresrank.js";
+export * from "./leaderboardthresholdslist.js";
+export * from "./locationlist.js";
 export * from "./taglist.js";
 export * from "./websitepush.js";

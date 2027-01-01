@@ -12,11 +12,15 @@ Returns the rank that each of up to 100 scores would have on one leaderboard, wi
 
 ## Request
 
-`leaderboard`, `appId`, `isFoil`, `steamBadgeId` and `country` name the leaderboard, as in `leaderboard.accounts.list`. `scores` are in the unit of the leaderboard: XP on `xp`, minutes on `playtime`.
+`leaderboard`, `appId`, `isFoil`, `steamBadgeId`, `region`, `country`, `state` and `city` name the leaderboard, as in `leaderboard.accounts.list`. `scores` are in the unit of the leaderboard: XP on `xp`, minutes on `playtime`.
 
 ## Ranks
 
 A score ranks after the accounts that have the same score. `above` is the row one rank higher. `below` is the account that has the rank now, which the score would push down.
+
+## Neighbours
+
+`above` and `below` are the nearest row on each side. For more rows, send `neighbours`, up to 10: `rowsAbove` and `rowsBelow` then hold up to that many rows on each side, in rank order. They read only the rows around the ranks you name, and reach any depth.
 
 ## Freshness
 
@@ -24,7 +28,7 @@ Ranks are live.
 
 ## Cost
 
-Each score uses one unit of the key's 50,000 daily units. All leaderboard routes share these units.
+Each score uses one unit of the key's 50,000 daily units. With `neighbours` above 1, each row past the nearest one on each side uses one more unit. All leaderboard routes share these units.
 
 ## Example
 
@@ -56,13 +60,17 @@ const steamSets = new SteamSets({
 async function run() {
   const result = await steamSets.leaderboard.scores.rank({
     appId: 730,
+    city: "Munich",
     country: "DE",
     isFoil: false,
     leaderboard: "xp",
+    neighbours: 3,
+    region: "Europe",
     scores: [
       1000000,
       2500000,
     ],
+    state: "02",
     steamBadgeId: 13,
   });
 
@@ -89,13 +97,17 @@ const steamSets = new SteamSetsCore({
 async function run() {
   const res = await leaderboardScoresRank(steamSets, {
     appId: 730,
+    city: "Munich",
     country: "DE",
     isFoil: false,
     leaderboard: "xp",
+    neighbours: 3,
+    region: "Europe",
     scores: [
       1000000,
       2500000,
     ],
+    state: "02",
     steamBadgeId: 13,
   });
   if (res.ok) {

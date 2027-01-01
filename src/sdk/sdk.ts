@@ -11,6 +11,7 @@ import { Group } from "./group.js";
 import { Inventory } from "./inventory.js";
 import { Item } from "./item.js";
 import { Leaderboard } from "./leaderboard.js";
+import { Location } from "./location.js";
 import { Tag } from "./tag.js";
 import { Website } from "./website.js";
 
@@ -53,6 +54,11 @@ export class SteamSets extends ClientSDK {
   private _leaderboard?: Leaderboard;
   get leaderboard(): Leaderboard {
     return (this._leaderboard ??= new Leaderboard(this._options));
+  }
+
+  private _location?: Location;
+  get location(): Location {
+    return (this._location ??= new Location(this._options));
   }
 
   private _tag?: Tag;

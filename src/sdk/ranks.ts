@@ -17,7 +17,7 @@ export class Ranks extends ClientSDK {
    *
    * ## Request
    *
-   * `leaderboard`, `appId`, `isFoil`, `steamBadgeId` and `country` name the leaderboard, as in `leaderboard.accounts.list`. Each entry in `accounts` is an account id, a SteamID64, a vanity or a steamcommunity.com profile URL, as in `account.get`.
+   * `leaderboard`, `appId`, `isFoil`, `steamBadgeId`, `region`, `country`, `state` and `city` name the leaderboard, as in `leaderboard.accounts.list`. Each entry in `accounts` is an account id, a SteamID64, a vanity or a steamcommunity.com profile URL, as in `account.get`. Leave out `accounts` for your own account: the account that owns the API key, or the signed-in account.
    *
    * ## Missing accounts
    *
@@ -27,13 +27,17 @@ export class Ranks extends ClientSDK {
    *
    * A hidden account in `above` or `below` keeps its rank, and its `account` is null.
    *
+   * ## Neighbours
+   *
+   * `above` and `below` are the nearest row on each side. For more rows, send `neighbours`, up to 10: `rowsAbove` and `rowsBelow` then hold up to that many rows on each side, in rank order. They read only the rows around the ranks you name, and reach any depth.
+   *
    * ## Freshness
    *
    * Ranks are live.
    *
    * ## Cost
    *
-   * Each entry in `accounts` uses one unit of the key's 50,000 daily units, found or not. All leaderboard routes share these units.
+   * Each entry in `accounts` uses one unit, and your own account uses one of the key's 50,000 daily units, found or not. With `neighbours` above 1, each row past the nearest one on each side uses one more unit. All leaderboard routes share these units.
    *
    * ## Example
    *
