@@ -66,7 +66,7 @@ let value: LeaderboardAccountsListResponseBody = {
         xp: 750706,
       },
       badge: {
-        completedAt: new Date("2026-08-10T15:22:56.008Z"),
+        completedAt: new Date("2027-08-10T18:31:17.307Z"),
         level: 5,
         xp: 500,
       },

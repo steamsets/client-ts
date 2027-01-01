@@ -67,7 +67,7 @@ let value: LeaderboardChangesListChange = {
     new: 1100,
     old: 1200,
   },
-  recordedAt: new Date("2026-12-23T11:32:52.799Z"),
+  recordedAt: new Date("2027-12-23T11:44:04.356Z"),
   score: {
     delta: 100,
     new: 1100,

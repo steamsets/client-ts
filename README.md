@@ -144,6 +144,14 @@ run();
 
 * [rank](docs/sdks/scores/README.md#rank) - Rank scores on a leaderboard
 
+### [Leaderboard.Thresholds](docs/sdks/thresholds/README.md)
+
+* [list](docs/sdks/thresholds/README.md#list) - List the rank each level reaches
+
+### [Location](docs/sdks/location/README.md)
+
+* [list](docs/sdks/location/README.md#list) - List the regions, countries, states and cities of the leaderboards
+
 ### [Tag](docs/sdks/tag/README.md)
 
 * [list](docs/sdks/tag/README.md#list) - List every badge tag
@@ -570,6 +578,8 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 - [`leaderboardGroupsList`](docs/sdks/groups/README.md#list) - List Steam groups by members
 - [`leaderboardRanksGet`](docs/sdks/ranks/README.md#get) - Get the ranks of accounts on a leaderboard
 - [`leaderboardScoresRank`](docs/sdks/scores/README.md#rank) - Rank scores on a leaderboard
+- [`leaderboardThresholdsList`](docs/sdks/thresholds/README.md#list) - List the rank each level reaches
+- [`locationList`](docs/sdks/location/README.md#list) - List the regions, countries, states and cities of the leaderboards
 - [`tagList`](docs/sdks/tag/README.md#list) - List every badge tag
 - [`websitePush`](docs/sdks/website/README.md#push) - Push a website's status, market and coins
 

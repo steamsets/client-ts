@@ -6,7 +6,7 @@
 import { LeaderboardRowBadge } from "@steamsets/client-ts/models/components";
 
 let value: LeaderboardRowBadge = {
-  completedAt: new Date("2024-08-24T18:50:46.125Z"),
+  completedAt: new Date("2025-08-25T13:39:39.842Z"),
   level: 5,
   xp: 500,
 };

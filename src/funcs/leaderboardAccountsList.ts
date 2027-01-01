@@ -32,18 +32,22 @@ import { Result } from "../types/fp.js";
  * List the accounts of a leaderboard
  *
  * @remarks
- * Returns one page of a ranked leaderboard: global, one country, one app, or one badge.
+ * Returns one page of a ranked leaderboard: global, one region, country, state or city, one app, or one badge.
  *
  * ## Request
  *
- * - `leaderboard` picks the leaderboard. `appPlaytime` needs `appId`.
+ * - `leaderboard` picks the leaderboard. `appPlaytime` needs `appId`. `donations` ranks what accounts donated to SteamSets.
  * - `badgeHighestLevel` and `badgeCompletionTime` rank one badge: `appId`, and `isFoil: true` for the foil badge. Steam's own badges belong to app 753 and also need `steamBadgeId`, such as 13 for Years of Service. Each row of a badge leaderboard has `badge`, the account's level, XP and craft time.
- * - `country` is an ISO 3166-1 alpha-2 code, such as `DE`. Leave it out for the global leaderboard.
- * - `fromRank` starts the page at a rank. Leave it out to start at rank 1.
+ * - `region`, `country`, `state` and `city` pick a place. Leave them all out for the global leaderboard. `location.list` lists the places with the fields to send.
+ *   - `region`, such as `Europe`, alone.
+ *   - `country`, an ISO 3166-1 alpha-2 code such as `DE`, alone.
+ *   - `state`, Steam's state code such as `02`, with its `country`.
+ *   - `city`, a city name such as `Munich`, with its `country` and `state`. A name is unique only within its state.
+ * - `fromRank` starts the page at a rank. Leave it out to start at rank 1. A page start, such as 1, 11 or 4,991, works with any key, so page 37 of 50 rows is `fromRank: 1801`.
  *
  * ## Depth
  *
- * A key reads as deep as its owner reads on steamsets.com. Without supporter perks, that is rank 5,000. Supporter perks read deeper and allow `fromRank` past 1. A page past the key's depth gets a 403, and the last page it may read has no `nextCursor`.
+ * A key reads as deep as its owner reads on steamsets.com. Without supporter perks, that is rank 5,000. Supporter perks read deeper and allow a `fromRank` that is not a page start, such as 1,234. A page past the key's depth has no entries but still gives `rankedOutOf`, and the last page the key may read has no `nextCursor`.
  *
  * ## Hidden accounts
  *

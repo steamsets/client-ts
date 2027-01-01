@@ -9,7 +9,7 @@ let value: AppGetResponseBody = {
   dollarSchema: "https://api.steamsets.com/schemas/AppGetResponseBody.json",
   apps: [],
   missing: [],
-  snapshotAt: new Date("2024-03-15T22:28:37.474Z"),
+  snapshotAt: new Date("2025-03-16T20:50:10.068Z"),
 };
 ```
 

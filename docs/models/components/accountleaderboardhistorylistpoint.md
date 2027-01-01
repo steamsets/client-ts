@@ -7,7 +7,7 @@ import { AccountLeaderboardHistoryListPoint } from "@steamsets/client-ts/models/
 
 let value: AccountLeaderboardHistoryListPoint = {
   rank: 1532,
-  recordedAt: new Date("2024-07-22T01:05:57.980Z"),
+  recordedAt: new Date("2025-07-22T20:39:11.449Z"),
   score: 812345,
 };
 ```

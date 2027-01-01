@@ -10,7 +10,7 @@ let value: AccountMeBadge = {
   badgeIds: [
     "bdg_123",
   ],
-  completedAt: new Date("2025-12-05T22:00:00.214Z"),
+  completedAt: new Date("2026-12-06T06:33:50.141Z"),
   isFoil: true,
   level: 700997,
   xp: 386199,

@@ -15,5 +15,5 @@ let value: LeaderboardRanksGetRequestBodyLeaderboard = "xp";
 ## Values
 
 ```typescript
-"xp" | "apps" | "badges" | "normalBadges" | "foilBadges" | "playtime" | "awardsGiven" | "awardsReceived" | "pointsGiven" | "pointsReceived" | "bans" | "vacBans" | "gameBans" | "steamSets" | "appPlaytime" | "badgeHighestLevel" | "badgeCompletionTime" | Unrecognized<string>
+"xp" | "apps" | "badges" | "normalBadges" | "foilBadges" | "playtime" | "awardsGiven" | "awardsReceived" | "pointsGiven" | "pointsReceived" | "bans" | "vacBans" | "gameBans" | "steamSets" | "donations" | "appPlaytime" | "badgeHighestLevel" | "badgeCompletionTime" | Unrecognized<string>
 ```

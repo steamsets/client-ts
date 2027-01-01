@@ -11,6 +11,10 @@ import {
   LeaderboardNeighbour$inboundSchema,
 } from "./leaderboardneighbour.js";
 import {
+  LeaderboardRow,
+  LeaderboardRow$inboundSchema,
+} from "./leaderboardrow.js";
+import {
   LeaderboardRowBadge,
   LeaderboardRowBadge$inboundSchema,
 } from "./leaderboardrowbadge.js";
@@ -33,6 +37,14 @@ export type LeaderboardRanksGetRank = {
    */
   rank: number;
   /**
+   * Up to neighbours rows above the account, in rank order. Hidden accounts keep their row, with account null.
+   */
+  rowsAbove: Array<LeaderboardRow>;
+  /**
+   * Up to neighbours rows below the account, in rank order.
+   */
+  rowsBelow: Array<LeaderboardRow>;
+  /**
    * The value the leaderboard sorts by.
    */
   score: number;
@@ -50,6 +62,8 @@ export const LeaderboardRanksGetRank$inboundSchema: z.ZodMiniType<
     below: z.nullable(LeaderboardNeighbour$inboundSchema),
     input: z.string(),
     rank: z.int(),
+    rowsAbove: z.array(LeaderboardRow$inboundSchema),
+    rowsBelow: z.array(LeaderboardRow$inboundSchema),
     score: z.int(),
   })
 );

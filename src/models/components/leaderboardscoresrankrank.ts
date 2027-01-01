@@ -10,6 +10,10 @@ import {
   LeaderboardNeighbour,
   LeaderboardNeighbour$inboundSchema,
 } from "./leaderboardneighbour.js";
+import {
+  LeaderboardRow,
+  LeaderboardRow$inboundSchema,
+} from "./leaderboardrow.js";
 
 export type LeaderboardScoresRankRank = {
   above: LeaderboardNeighbour | null;
@@ -18,6 +22,14 @@ export type LeaderboardScoresRankRank = {
    * The rank an account with this score would have. It ranks after equal scores.
    */
   rank: number;
+  /**
+   * Up to neighbours rows above the rank, in rank order.
+   */
+  rowsAbove: Array<LeaderboardRow>;
+  /**
+   * Up to neighbours rows from the rank down, in rank order: the account that has the rank now comes first.
+   */
+  rowsBelow: Array<LeaderboardRow>;
   /**
    * The score, as sent.
    */
@@ -33,6 +45,8 @@ export const LeaderboardScoresRankRank$inboundSchema: z.ZodMiniType<
     above: z.nullable(LeaderboardNeighbour$inboundSchema),
     below: z.nullable(LeaderboardNeighbour$inboundSchema),
     rank: z.int(),
+    rowsAbove: z.array(LeaderboardRow$inboundSchema),
+    rowsBelow: z.array(LeaderboardRow$inboundSchema),
     score: z.int(),
   })
 );

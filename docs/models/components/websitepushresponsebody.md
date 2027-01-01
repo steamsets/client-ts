@@ -10,7 +10,7 @@ let value: WebsitePushResponseBody = {
     "https://api.steamsets.com/schemas/WebsitePushResponseBody.json",
   isClientOutdated: false,
   issues: [],
-  staleAt: new Date("2024-03-18T12:50:37.097Z"),
+  staleAt: new Date("2025-03-19T11:08:44.837Z"),
   stored: {
     coins: [],
     games: {

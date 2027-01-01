@@ -9,7 +9,7 @@ let value: AccountMeListBadgesResponseBody = {
   dollarSchema:
     "https://api.steamsets.com/schemas/AccountMeListBadgesResponseBody.json",
   badges: [],
-  badgesUpdatedAt: new Date("2026-02-28T03:08:35.794Z"),
+  badgesUpdatedAt: new Date("2027-02-28T09:51:46.929Z"),
   nextCursor: "<value>",
 };
 ```

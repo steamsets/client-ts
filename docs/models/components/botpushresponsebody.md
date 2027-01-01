@@ -9,7 +9,7 @@ let value: BotPushResponseBody = {
   dollarSchema: "https://api.steamsets.com/schemas/BotPushResponseBody.json",
   isClientOutdated: true,
   issues: [],
-  staleAt: new Date("2024-10-28T08:53:37.570Z"),
+  staleAt: new Date("2025-10-29T02:17:39.889Z"),
   stored: {
     games: {
       copies: 337516,

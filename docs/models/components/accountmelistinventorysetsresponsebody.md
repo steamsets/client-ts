@@ -8,9 +8,9 @@ import { AccountMeListInventorySetsResponseBody } from "@steamsets/client-ts/mod
 let value: AccountMeListInventorySetsResponseBody = {
   dollarSchema:
     "https://api.steamsets.com/schemas/AccountMeListInventorySetsResponseBody.json",
-  inventoryUpdatedAt: new Date("2025-07-27T03:33:40.837Z"),
+  inventoryUpdatedAt: new Date("2026-07-27T15:00:38.336Z"),
   nextCursor: "<value>",
-  nextRefreshAt: new Date("2026-02-08T20:51:05.959Z"),
+  nextRefreshAt: new Date("2027-02-09T03:59:35.571Z"),
   sets: [],
   total: 404313,
 };
